@@ -25,6 +25,6 @@ Command target | Description
 -------------- | -----------
 `@r` | All prisoners in Red team
 `@b` | All prisoners in Blue team
-`@n` | All prisoners not in Red or Blue team
+`@n` | All prisoners neither in Red or Blue team
 `@rb` | All prisoners in Red or Blue team
 **Example:** `sm_slay @r` - Kills all Red team players
