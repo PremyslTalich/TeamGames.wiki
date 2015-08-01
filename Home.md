@@ -8,9 +8,9 @@ TeamGames is modular system for JailBreak servers with many features:
 
 Player command | Description
 ------- | -----------
-`sm_tg` | Open TeamGames main menu (Only for living CTs or admins with override access for `sm_teamgames`)
+`sm_tg` | Open TeamGames main menu (Only for living wardens or admins with override access for `sm_teamgames`)
 `sm_games` | List of all loaded games
-`sm_rebel`, `sm_r` | Make yourself a rebel! (Only for living and non-rebel Ts)
+`sm_rebel`, `sm_r` | Make yourself a rebel! (Only for living and non-rebel prisoners)
 
 Admin command | Default access | Description
 ------------- | -------------- | -----------
@@ -20,3 +20,11 @@ Admin command | Default access | Description
 `sm_tglist` | Generic | List of all loaded modules
 `sm_tgvisible` | Generic | Set module visibility in TG menu
 `sm_tgupdate` | Root | Update TeamGames plugin via Updater
+
+Command target | Description
+-------------- | -----------
+`@r` | All prisoners in Red team
+`@b` | All prisoners in Blue team
+`@n` | All prisoners not in Red or Blue team
+`@rb` | All prisoners in Red or Blue team
+**Example:** `sm_slay @r` - Kills all Red team players
