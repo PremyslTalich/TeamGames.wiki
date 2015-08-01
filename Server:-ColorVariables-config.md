@@ -7,3 +7,6 @@ Variable | Description
 `tg-blueteam` | Blue team color
 `tg-settings` | Module settings (mostly game settings) color
 `tg-module` | Module name color
+|
+`@tg-player` | Player's TG team color
+`@tg-team` | TG team color
