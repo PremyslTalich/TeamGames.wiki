@@ -2,39 +2,39 @@
 // Should TeamGames use plugin Updater? (https://forums.alliedmods.net/showthread.php?t=169095) (1 = true, 0 = false)
 // -
 // Default: "1"
-tg_autoupdate "1"
+tg_autoupdate
 
 // Print important messages twice (translations: GamePreparation, GameStart, TeamWins-RedTeam, TeamWins-BlueTeam and TeamWins-Tie)? (1 = true, 0 = false)
 // -
 // Default: "1"
-tg_chat_doubleimportant "1"
+tg_chat_doubleimportant
 
 // Use chat name prefix (for player in team red or team blue)? (1 = true, 0 = false) (requires plugin "simple-chatprocessor.smx")
 // -
 // Default: "1"
-tg_chat_teamprefix "1"
+tg_chat_teamprefix
 
 // Force set convar "mp_autokick 0" every map start? (1 = true, 0 = false)
 // -
 // Default: "1"
-tg_cvar_autokick "1"
+tg_cvar_autokick
 
 // Force set convar "ff_damage_reduction_bullets", "ff_damage_reduction_grenade", "ff_damage_reduction_grenade_self" and "ff_damage_reduction_other" to "1" every map start? Only for CS:GO. (1 = true, 0 = false)
 // -
 // Default: "1"
-tg_cvar_ff_reduction "1"
+tg_cvar_ff_reduction
 
 // 0 = do nothing "mp_friendlyfire"
 // 1 = set "mp_friendlyfire 1" every map start (after configs are loaded)
 // 2 = set "mp_friendlyfire 1" when game is in progress and set "mp_friendlyfire 0" otherwise.
 // -
 // Default: "1"
-tg_cvar_friendlyfire "1"
+tg_cvar_friendlyfire
 
 // Force set convar "mp_tkpunish 0" every map start? (1 = true, 0 = false)
 // -
 // Default: "1"
-tg_cvar_tkpunish "1"
+tg_cvar_tkpunish
 
 // Color player who crossed laser fence?
 // 	0 = no
@@ -42,7 +42,7 @@ tg_cvar_tkpunish "1"
 // 	2 = only when game is in progress)
 // -
 // Default: "1"
-tg_fence_color "1"
+tg_fence_color
 
 // Freeze player who crossed laser fence.
 // 	0 = no
@@ -50,14 +50,14 @@ tg_fence_color "1"
 // 	2 = only when game is in progress)
 // -
 // Default: "2"
-tg_fence_freeze "2"
+tg_fence_freeze
 
 // Height of fence. (Player can jump over fence)
 // -
 // Default: "72.0"
 // Minimum: "12.000000"
 // Maximum: "1024.000000"
-tg_fence_height "72.0"
+tg_fence_height
 
 // Notify in chat that player crossed laser fence?
 // 	0 = no
@@ -65,19 +65,19 @@ tg_fence_height "72.0"
 // 	2 = only when game is in progress)
 // -
 // Default: "2"
-tg_fence_notify "2"
+tg_fence_notify
 
 // RRGGBB (hex rgb) - color used on punished player
 // -
 // Default: "000000"
-tg_fence_punishcolor "000000"
+tg_fence_punishcolor
 
 // Time in seconds to punish (color and freeze) player who crossed laser fence.
 // -
 // Default: "0.75"
 // Minimum: "0.000000"
 // Maximum: "600.000000"
-tg_fence_punishlength "0.75"
+tg_fence_punishlength
 
 // Fence type:
 // 	0 = fence is turned off
@@ -85,7 +85,7 @@ tg_fence_punishlength "0.75"
 // 	2 = rope fence
 // -
 // Default: "1"
-tg_fence_type "1"
+tg_fence_type
 
 // Should be survivors (after game end) moved to "NoneTeam"?
 // 	0 = don't move them
@@ -93,19 +93,19 @@ tg_fence_type "1"
 // 	2 = let the game decide)
 // -
 // Default: "0"
-tg_game_movesurvivors "0"
+tg_game_movesurvivors
 
 // Action taken when red/blue T attack CT during game
 // 	0 = no dmg & no rebel
 // 	1 = no dmg & make rebel
 // -
 // Default: "1"
-tg_game_rebelattack "1"
+tg_game_rebelattack
 
 // How many games can be played in one round. (-1 = no limit)
 // -
 // Default: "-1"
-tg_game_roundlimit "-1"
+tg_game_roundlimit
 
 // Should survivors recieve striped weapons, health and armor in Game preparation?
 // 	0 = no
@@ -113,7 +113,7 @@ tg_game_roundlimit "-1"
 // 	2 = let the game decide)
 // -
 // Default: "2"
-tg_game_saveweapons "2"
+tg_game_saveweapons
 
 // How long should logs be hold (in hours)
 // 	0.0 = logging turned off
@@ -123,43 +123,43 @@ tg_game_saveweapons "2"
 // Default: "72.0"
 // Minimum: "-1.000000"
 // Maximum: "600.000000"
-tg_logtime "72.0"
+tg_logtime
 
 // Should be marks enabled? (1 = true, 0 = false)
 // -
 // Default: "1"
-tg_mark_allow "1"
+tg_mark_allow
 
 // Mark spawn laser life (in seconds) (0.0 = no laser).
 // -
 // Default: "0.4"
 // Minimum: "0.000000"
 // Maximum: "600.000000"
-tg_mark_laser "0.4"
+tg_mark_laser
 
 // How many seconds should be one mark spawned
 // -
 // Default: "20.0"
 // Minimum: "0.500000"
 // Maximum: "600.000000"
-tg_mark_life "20.0"
+tg_mark_life
 
 // How many marks can be spawned at the moment
 // -
 // Default: "20"
-tg_mark_limit "20"
+tg_mark_limit
 
 // How many percent of alive CTs must use !tg to unlock !tg menu (0.0 = no limit)
 // -
 // Default: "0.0"
 // Minimum: "0.000000"
 // Maximum: "1.000000"
-tg_menu_percent "0.0"
+tg_menu_percent
 
 // Default visibility of new modules (might not work properly). (1 = visible, 0 = invisible)
 // -
 // Default: "1"
-tg_module_defvisibility "1"
+tg_module_defvisibility
 
 // Allow self damage (only for Ts)?
 // 	0 = No self damage
@@ -167,24 +167,24 @@ tg_module_defvisibility "1"
 // 	2 = Allow sefl damage, even in game
 // -
 // Default: "0"
-tg_player_selfdmg "0"
+tg_player_selfdmg
 
 // Can Ts in different teams (excluding none team) attack themselves even if there is no game? (requires "mp_friendlyfire 1") (1 = true, 0 = false)
 // -
 // Default: "0"
-tg_team_attack "0"
+tg_team_attack
 
 // How many seconds after team change should be player immune from changing team.
 // -
 // Default: "2.0"
 // Minimum: "0.000000"
 // Maximum: "600.000000"
-tg_team_changedelay "2.0"
+tg_team_changedelay
 
 // How should be teams differentiated? (0 = color, 1 = skin)
 // -
 // Default: "1"
-tg_team_diff "1"
+tg_team_diff
 
 // Location for notification about player's team.
 // 	0 = turned off
@@ -194,5 +194,5 @@ tg_team_diff "1"
 // 	4 = screen overlay (this might break other overlays!)
 // -
 // Default: "1"
-tg_team_notification "1"
+tg_team_notification
 ```
