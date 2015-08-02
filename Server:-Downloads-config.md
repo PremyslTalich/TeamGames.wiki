@@ -10,8 +10,8 @@ Prefix | Description
 `[TeamOverlay <team = none|red|blue>]` | Material file used as an overlay for players in `<team>`
 `[RebelSound]` | Sound file played when somebody became a rebel
  | 
-`[Mark <team = none|red|blue> <vertical offset> <scale>]` | Material file used for `<team>` mark
-`[MarkLaser <team = none|red|blue> <r> <g> <b> <a>]` | Material file used for `<team>` mark laser
+`[Mark <team = red|blue> <vertical offset> <scale>]` | Material file used for `<team>` mark
+`[MarkLaser <team = red|blue> <r> <g> <b> <a>]` | Material file used for `<team>` mark laser
  | 
 `[FenceMaterial <width> <r> <g> <b> <a>]` | Material file used for fence beam/rope
 `[FenceCorner]` | Model file used for fence corners
