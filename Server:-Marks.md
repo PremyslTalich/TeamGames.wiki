@@ -1,4 +1,4 @@
-Wardens can spawn marks by `Shooting + USE` (red mard) or `Shooting + WALK` (blue mark).
+Wardens can spawn marks by `Shooting + USE` (red mark) or `Shooting + WALK` (blue mark).
 
 ###Marks settings
 ConVar | Description
