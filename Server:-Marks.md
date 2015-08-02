@@ -1,1 +1,1 @@
-init
+Wardens can spawn marks by `Shooting + USE` (red mard) or `Shooting + WALK` (blue mark).
