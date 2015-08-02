@@ -10,6 +10,7 @@ ConVar | Description
 
 <br/>
 File prefix `[Mark <team> <vertical offset> <scale>]`
+- Example: `[Mark Red 12.0 0.125] materials/decals/custom/redstar.vmt`
 
 Argument | Description
 -------- | -----------
@@ -19,6 +20,7 @@ Argument | Description
 
 <br/>
 File prefix `[MarkLaser <team> <r> <g> <b> <a>]`
+- Example: `[MarkLaser Red 255 0 0 255] materials/sprites/laserbeam.vmt`
 
 Argument | Description
 -------- | -----------
