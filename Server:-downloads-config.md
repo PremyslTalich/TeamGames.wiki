@@ -16,4 +16,4 @@ Prefix | Description
 `[FenceMaterial <width> <r> <g> <b> <a>]` | Material file used for fence beam/rope
 `[FenceCorner]` | Model file used for fence corners
 
-
+Every prefixed file is given to TG modules via `forward TG_OnDownloadFile(String:file[], String:prefixName[], Handle:args, &bool:known);`
