@@ -16,3 +16,14 @@ Argument | Description
 `team` | Team (Red or Blue)
 `vertical offset` | Vertical offset of spawned mark from shot impact
 `scale` | Scale of texture used for mark
+
+<br/>
+File prefix `[MarkLaser <team> <r> <g> <b> <a>]`
+
+Argument | Description
+-------- | -----------
+`team` | Team (Red or Blue)
+`r` | Amount of red color in render (0-255)
+`g` | Amount of green color in render (0-255)
+`b` | Amount of blue color in render (0-255)
+`a` | Amount of alpha in render (0-255)
