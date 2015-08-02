@@ -2,7 +2,7 @@ TeamGames uses [DTC](https://github.com/KissLick/DownloadTableConfig) to manage 
 
 Prefix | Description
 ------ | -----------
-`[GamePrepare <time left = 1..5>]` | Sound file played in preparation (`<time left>` sec. left) for game
+`[GamePrepare <time left = 1-5>]` | Sound file played in preparation (`<time left>` sec. left) for game
 `[GameStart]` | Sound file played on game start
 `[GameEnd <team = none|red|blue>]` | Sound file played on game end (`<team>` won the game)
  | 
