@@ -6,7 +6,6 @@ You can do following things with the config:
 - Set separators for items (prepend, append or both)
 - Disable module item loading
 
-
 ```SourcePawn
 "Root" // DO NOT CHANGE THINS!
 {
