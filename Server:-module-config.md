@@ -4,32 +4,38 @@ You can do following things with the config:
 - Change the order of items in menu
 - Change the visibility of items in menu
 - Set separators for items (prepend, append or both)
-- Change default item name
 - Disable module item loading
 
 ```SourcePawn
-"Root"
+"Root" // DO NOT CHANGE THINS!
 {
-	"MainMenu"
+	"MainMenu" // DO NOT CHANGE THINS!
 	{
 		"Core_TeamsMenu"{}
-		"Core_GamesMenu"{}
+		"Core_GamesMenu"
+		{
+			"visibility" "0" // Make this item invisible
+		}
 		"Core_GamesMenu-FiftyFifty"{}
 		"Core_GamesMenu-RedOnly"{}
 		"Core_FencesMenu"{}
 		"Core_StopGame"{}
-		"Core_GamesRoundLimitInfo"{}
+		"Core_GamesRoundLimitInfo"
+		{
+			"disabled" "1" // Disable this item
+		}
 		"Core_Separator"{}
 		"BombToss-SpawnBomb"
 		{
 			"name"	"Spawn bomb (32)"
+			"separator" "append" // Append separator after this item
 		}
 		"BombToss-Target"
 		{
 			"name"	"Spawn target"
 		}
 	}
-	"GamesMenu"
+	"GamesMenu" // DO NOT CHANGE THINS!
 	{
 		"KnifeFight-FiftyFifty"
 		{
