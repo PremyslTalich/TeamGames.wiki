@@ -18,4 +18,5 @@ Prefix | Description
 
 Every prefixed file is given to TG modules via
 ```SourcePawn
-forward TG_OnDownloadFile(String:file[], String:prefixName[], Handle:args, &bool:known);```
+forward TG_OnDownloadFile(String:file[], String:prefixName[], Handle:args, &bool:known);
+```
