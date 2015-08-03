@@ -56,3 +56,16 @@ You can do following things with the config:
 	}
 }
 ```
+
+**Core menu items**
+
+Item | Description
+---- | -----------
+`Core_TeamsMenu` | Open TG teams menu
+`Core_GamesMenu` | Open TG games menu
+`Core_GamesMenu-FiftyFifty` | Open TG games menu (with only FiftyFifty games)
+`Core_GamesMenu-RedOnly` | Open TG games menu (with only RedOnly games)
+`Core_FencesMenu` | Open TG fences menu
+`Core_StopGame` | Stop currently running game
+`Core_GamesRoundLimitInfo` | Show how many games left in this round (ConVar `tg_game_roundlimit`)
+`Core_Separator` | Menu separator (empty line)
