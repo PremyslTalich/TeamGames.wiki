@@ -26,7 +26,7 @@ File prefix `[MarkLaser <team> <r> <g> <b> <a>]`
 Argument | Description
 -------- | -----------
 `team` | Team (Red or Blue)
-`r` | Amount of red color in render (`0-255`)
-`g` | Amount of green color in render (`0-255`)
-`b` | Amount of blue color in render (`0-255`)
-`a` | Amount of alpha in render (`0-255`)
+`r` | Rendered amount of red color (`0-255`)
+`g` | Rendered amount of green color (`0-255`)
+`b` | Rendered amount of blue color (`0-255`)
+`a` | Rendered amount of alpha (`0-255`)
