@@ -4,6 +4,8 @@ Player command | Description
 `sm_games` | List of all loaded games
 `sm_rebel`, `sm_r` | Make yourself a rebel! (Only for living and non-rebel prisoners)
 
+<br/>
+
 Admin command | Default access | Description
 ------------- | -------------- | -----------
 `sm_teamgames` | Generic | Open TeamGames main menu
@@ -12,6 +14,8 @@ Admin command | Default access | Description
 `sm_tglist` | Generic | List of all loaded modules
 `sm_tgvisible` | Generic | Set module visibility in TG menu
 `sm_tgupdate` | Root | Update TeamGames plugin via Updater
+
+<br/>
 
 Command target | Description
 -------------- | -----------
