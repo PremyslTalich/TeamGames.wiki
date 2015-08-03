@@ -2,3 +2,29 @@ Wardens can spawn a square fence for prisoners.
 ![fence](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/screenshots/fence.jpg)
 
 ###Fences settings
+
+ConVar | Description
+------ | -----------
+`tg_fence_type` | Fence type (or turn off fence)
+`tg_fence_height` | Height of fence
+`tg_fence_notify` | Notify in chat that player crossed laser fence
+`tg_fence_punishlength` | Time in seconds to punish (color and freeze) player who crossed laser fence
+`tg_fence_freeze` | Freeze player who crossed laser fence
+`tg_fence_color` | Color player who crossed laser fence
+`tg_fence_punishcolor` | Color used on punished player
+
+<br/>
+File prefix `[FenceMaterial <width> <r> <g> <b> <a>]`
+- Example: `[FenceMaterial 1.0 255 255 255 255] materials/cable/bf_rope.vmt`
+
+Argument | Description
+-------- | -----------
+`width` | Width of the fence beam/rope
+`r` | Rendered amount of red color (`0-255`)
+`g` | Rendered amount of green color (`0-255`)
+`b` | Rendered amount of blue color (`0-255`)
+`a` | Rendered amount of alpha (`0-255`)
+
+<br/>
+File prefix `[FenceCorner]`
+- Example: `[FenceCorner] models/ks/tg/ring_corner.mdl`
