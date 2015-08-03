@@ -56,7 +56,7 @@ You can do following things with the config:
 	}
 }
 ```
-
+<br/>
 **Core menu items**
 
 Item | Description
