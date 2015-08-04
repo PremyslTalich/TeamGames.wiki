@@ -24,3 +24,7 @@ TeamGames is modular system for JailBreak servers with many features:
 - Pistol zoom battle
 - Reload battle
 - Taser mania
+
+##Non-game modules
+- Bomb toss
+- Permanent fences
