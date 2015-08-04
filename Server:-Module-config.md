@@ -6,6 +6,8 @@ You can do following things with the config:
 - Set separators for items (prepend, append or both)
 - Disable module item loading
 
+##Config example
+
 ```SourcePawn
 "Root" // DO NOT CHANGE THINS!
 {
@@ -56,8 +58,7 @@ You can do following things with the config:
 	}
 }
 ```
-<br/>
-**Core menu items**
+##Core menu items
 
 Item | Description
 ---- | -----------
@@ -69,3 +70,10 @@ Item | Description
 `Core_StopGame` | Stop currently running game
 `Core_GamesRoundLimitInfo` | Show how many games left in this round (ConVar `tg_game_roundlimit`)
 `Core_Separator` | Menu separator (empty line)
+
+##Overriding menu items access
+
+You can use [SourceMod override system](https://wiki.alliedmods.net/Overriding_Command_Access_%28SourceMod%29) to restrict access to menu items (games included).<br/>
+As override command use `TG_Game-GAME_ID`, `TG_MenuItem-MENU_ITEM_ID` or just `MODULE_ID`.
+
+P.S.: `GAME_ID`, `MENU_ITEM_ID` and `MODULE_ID` are in fact same.
