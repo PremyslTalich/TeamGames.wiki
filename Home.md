@@ -12,7 +12,7 @@ TeamGames is modular system for JailBreak servers with many features:
 
 **RedOnly:**
 - Hot popato
-- Drungken Rambo
+- Drunken Rambo
 
 **FiftyFifty:**
 - HE grenades
