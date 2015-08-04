@@ -3,3 +3,24 @@ TeamGames is modular system for JailBreak servers with many features:
 - Team based games
 - Two different marks (each for one team)
 - Fences (reacts only to prisoners and according to server settings)
+
+###Games
+
+**RedOnly:**
+- Hot popato
+- Drungken Rambo
+
+**FiftyFifty:**
+- HE grenades
+- Machines + 500 HP
+- Cocktail party
+
+**Both:**
+- Chicken hunt
+- Gun fight
+- HeadShot only
+- Knife fight
+- No zoom
+- Pistol zoom battle
+- Reload battle
+- Taser mania
