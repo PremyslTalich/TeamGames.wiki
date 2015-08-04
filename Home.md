@@ -4,6 +4,7 @@ TeamGames is modular system for JailBreak servers with many features:
 - Two different marks (each for one team)
 - Fences (reacts only to prisoners and according to server settings)
 - Fully in translations files and using [ColorVariables](https://github.com/KissLick/ColorVariables)
+- Using SourceMod override system to restrict module access player per player
 - Wide API for plugin developers
 
 ##Games
