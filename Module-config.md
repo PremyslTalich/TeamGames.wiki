@@ -9,9 +9,9 @@ You can do following things with the config:
 ##Config example
 
 ```SourcePawn
-"Root" // DO NOT CHANGE THINS!
+"Root" // DO NOT CHANGE THIS!
 {
-	"MainMenu" // DO NOT CHANGE THINS!
+	"MainMenu" // DO NOT CHANGE THIS!
 	{
 		"Core_TeamsMenu"{}
 		"Core_GamesMenu"
@@ -37,7 +37,7 @@ You can do following things with the config:
 			"name"	"Spawn target"
 		}
 	}
-	"GamesMenu" // DO NOT CHANGE THINS!
+	"GamesMenu" // DO NOT CHANGE THIS!
 	{
 		"KnifeFight-FiftyFifty"
 		{
