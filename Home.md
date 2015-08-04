@@ -1,5 +1,5 @@
 TeamGames is modular system for JailBreak servers with many features:
-- Two teams, red and blue
+- Two [teams](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/screenshots/teams.jpg), red and blue
 - Team based games
 - Two different [marks](https://github.com/KissLick/TeamGames/wiki/Marks) (each for one team)
 - [Fences](https://github.com/KissLick/TeamGames/wiki/Fences) (reacts only to prisoners and according to server settings)
