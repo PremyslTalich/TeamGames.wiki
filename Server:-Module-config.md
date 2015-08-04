@@ -73,7 +73,6 @@ Item | Description
 
 ##Overriding menu items access
 
-You can use [SourceMod override system](https://wiki.alliedmods.net/Overriding_Command_Access_%28SourceMod%29) to restrict access to menu items (games included).<br/>
-As override command use `TG_Game-GAME_ID`, `TG_MenuItem-MENU_ITEM_ID` or just `MODULE_ID`.
+You can use [SourceMod override system](https://wiki.alliedmods.net/Overriding_Command_Access_%28SourceMod%29) to restrict access to menu items (games included). As override command use `TG_Game-GAME_ID`, `TG_MenuItem-MENU_ITEM_ID` or just `MODULE_ID`.
 
 P.S.: `GAME_ID`, `MENU_ITEM_ID` and `MODULE_ID` are in fact same.
