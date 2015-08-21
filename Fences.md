@@ -31,7 +31,7 @@ File prefix `[FenceCorner]`
 
 ---
 
-You can also disable fences on certain maps.
+You can also disable fences on certain maps. This way is better than ConVar `tg_fence_type 0`, because this won't precache needed models.
 
 **Example for** `jb_clouds_final5`**:**<br/>
 Create file `jb_clouds_final5.disabled` in directory `configs/teamgames/fences/` (empty file is OK, the file just has to exist)
