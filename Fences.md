@@ -28,3 +28,10 @@ Argument | Description
 <br/>
 File prefix `[FenceCorner]`
 - Example: `[FenceCorner] models/ks/tg/ring_corner.mdl`
+
+---
+
+You can also disable fences on certain maps.
+
+**Example for** `jb_clouds_final5`**:**<br/>
+Create file `jb_clouds_final5.disabled` in directory `configs/teamgames/fences/` (empty file is OK, the file just has to exist)
