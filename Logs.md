@@ -1,3 +1,8 @@
+##Settings
+
+ConVar | Description
+------ | -----------
+`tg_logtime` | `0.0` = logging turned off <br/> `-1.0` = loggin on + logs are hold forever <br/> `> 0.0` = loggin on + older logs are deleted
 ##Prefixes
 
 Prefix | Description
