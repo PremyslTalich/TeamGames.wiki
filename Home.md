@@ -1,6 +1,6 @@
 asd
 
-<iframe width="560" height="315" src="http://www.youtube.com/embed/EKoxLxzWNOk" frameborder="0" allowfullscreen="allowfullscreen"></iframe>
+<iframe width="560" height="315" src="http://www.youtube.com/embed/EKoxLxzWNOk" frameborder="1" allowfullscreen="allowfullscreen"></iframe>
 
 TeamGames is modular system for JailBreak servers with many features:
 - Two [teams](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/screenshots/teams.jpg), red and blue
