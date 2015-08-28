@@ -13,7 +13,7 @@ Prefix | Description
 `GameEnd` | Game ended
 `StopGame` | Game was terminated by warden/admin
 `SetPlayerTeam` | Player was moved to TG team
-`PlayerDeath` | Player in TG team died
+`PlayerDeath` | Player in TG team has died
 `PlayerLeaveGame` | Player left TG game
 `OnTeamEmpty` | Last player in TG team left the team
 `ModuleVisibility` | Admin changed module visibility in TG menu
