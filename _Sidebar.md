@@ -7,6 +7,7 @@
 * [ColorVariables](https://github.com/KissLick/ColorVariables)  
 * [TG menu & Modules config](Module-config)  
 * [Downloads config](Downloads-config)  
+* [Logs](Logs)  
 
 ## Developers
 * [Home](Home)  
