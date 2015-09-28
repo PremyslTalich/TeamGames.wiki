@@ -6,7 +6,7 @@
 * [Fences](Fences)  
 * [Commands](Commands)
 * [ConVars](ConVars)
-* [ColorVariables](https://github.com/KissLick/ColorVariables)  
+* [Chat & ColorVariables config](https://github.com/KissLick/Chat-&-ColorVariables-config)  
 * [TG menu & Modules config](Module-config)  
 * [Downloads config](Downloads-config)  
 * [Logs](Logs)  
