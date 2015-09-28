@@ -2,7 +2,7 @@ Player command | Description
 ------- | -----------
 `sm_tg` | Open TeamGames main menu (Only for living wardens or admins with override access for `sm_teamgames`)
 `sm_games` | List of all loaded games
-`sm_rebel`, `sm_r` | Make yourself a rebel! (Only for living and non-rebel prisoners)
+`sm_rebel` <br/> `sm_r` | Make yourself a rebel! (Only for living and non-rebel prisoners)
 
 <br/>
 
