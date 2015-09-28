@@ -6,6 +6,7 @@
 * [Fences](Fences)  
 * [ColorVariables](https://github.com/KissLick/ColorVariables)  
 * [TeamGames menu](Module-config)  
+* [Downloads config](Downloads-config)  
 
 ## Developers
 * [Home](Home)  
