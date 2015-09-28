@@ -31,8 +31,8 @@ ConVar | Description
 ------ | -----------
 `tg_game_roundlimit` | How many games can be played in one round? <br/> `-1` = no limit
 `tg_game_checkteams` | Check teams equality when starting FiftyFifty game?
-`tg_game_movesurvivors` | Move surviving prisoners to None team after game?
-`tg_game_saveweapons` | Return weapons and health to surviving prisoners after game?
+`tg_game_movesurvivors` | Move surviving prisoners to None team after game? <br/> `0` = No <br/> `1` = Allways <br/> `2` = Let the game decide
+`tg_game_saveweapons` | Return weapons and health to surviving prisoners after game? <br/> `0` = No <br/> `1` = Allways <br/> `2` = Let the game decide
 `tg_game_rebelattack` | Action taken when Red/Blue prisoner attacks a warden during a game. <br/> `0` = no dmg & no rebel <br/> `1` = no dmg & make rebel
 `tg_game_killfrags` | How many frags will prisoner get for killing enemy in team game?
 `tg_game_killscore` | How many score points will prisoner get for killing enemy in team game? *(Only for CS:GO)*
