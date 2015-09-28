@@ -5,7 +5,7 @@
 * [Marks](Marks)  
 * [Fences](Fences)  
 * [ColorVariables](https://github.com/KissLick/ColorVariables)  
-* [TG menu & Module config](Module-config)  
+* [TG menu & Modules config](Module-config)  
 * [Downloads config](Downloads-config)  
 
 ## Developers
