@@ -1,9 +1,8 @@
-##Settings
+### Settings
 
 ConVar | Description
 ------ | -----------
 `tg_logtime` | `0.0` = logging turned off <br/> `-1.0` = loggin on + logs are hold forever <br/> `> 0.0` = loggin on + older logs are deleted (in hours)
-##Prefixes
 
 Prefix | Description
 ------ | -----------
@@ -18,7 +17,7 @@ Prefix | Description
 `OnTeamEmpty` | Last player in TG team left the team
 `ModuleVisibility` | Admin changed module visibility in TG menu
 
-##Example
+### Example
 ```AutoHotkey
 TeamGames log file session started (file "logs/teamgames/1440691951-jb_clouds_final5.log")
 [RoundStart]
