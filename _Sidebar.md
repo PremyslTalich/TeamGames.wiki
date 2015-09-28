@@ -2,6 +2,10 @@
 ## Features
 * [Teams](Teams)  
 * [Games](Games)  
+* [Marks](Marks)  
+* [Fences](Fences)  
+* [ColorVariables](https://github.com/KissLick/ColorVariables)  
+* [TeamGames menu](Module-config)  
 
 ## Developers
 * [Home](Home)  
