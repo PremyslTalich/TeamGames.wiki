@@ -5,7 +5,7 @@ Modular SourceMod plugin system for CS:S/CS:GO JailBreak servers with many featu
 - Team based games
 - Two different [marks](Marks) (each for one team)
 - [Fences](Fences) (reacts only to prisoners and according to server settings)
-- Fully in translations files and using [ColorVariables](ColorVariables)
+- Fully in translations files and using [ColorVariables](https://github.com/KissLick/ColorVariables)
 - Use [SourceMod override system](https://wiki.alliedmods.net/Overriding_Command_Access_%28SourceMod%29) to [restrict module access](Module-config#overriding-menu-items-access) player by player
 - Customize [TeamGames menu](Module-config) as you wish
 - Keep [logs](Logs) of TeamGames activities
