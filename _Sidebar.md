@@ -1,9 +1,9 @@
 ## [Home](Home)
-### Features
+## Features
 * [Teams](Teams)  
 * [Games](Games)  
 
-### Developers
+## Developers
 * [Home](Home)  
 * [Teams](Teams)  
 * [Games](Games)  
