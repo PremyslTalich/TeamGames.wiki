@@ -1,4 +1,4 @@
-TeamGames uses [ColorVariables](https://github.com/KissLick/ColorVariables) to manage colors in chat.
+TeamGames uses [ColorVariables](https://github.com/KissLick/ColorVariables) to manage colors in chat, so you can easily change colors and prefix!
 
 Variable | Description
 -------- | -----------
