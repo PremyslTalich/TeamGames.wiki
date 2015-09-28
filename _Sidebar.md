@@ -1,3 +1,3 @@
-[Home](Home)
-[Teams](Teams)
-[Games](Games)
+[Home](Home)  
+[Teams](Teams)  
+[Games](Games)  
