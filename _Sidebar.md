@@ -16,5 +16,6 @@
 * Module templates
   * [Teams](Teams)
   * [Games](Games)
-* [Example game](Games)
-* [Games](Games)
+* Examples
+  * [Games](Games)
+  * [Games](Games)
