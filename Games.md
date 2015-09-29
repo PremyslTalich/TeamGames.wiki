@@ -29,7 +29,7 @@ But most games are made in both types.
 
 Player command | Description
 ------ | -----------
-`sm_games` | List all loaded games (you can also choose preffered one).
+`sm_games` | List of all loaded games (you can also choose preffered one).
 
 Admin command | Description
 ------ | -----------
