@@ -3,7 +3,7 @@ TeamGames provides you two teams, red team and blue team.
 ![TeamGames teams](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/screenshots/teams.jpg)
 
 ***Q:*** *Why only two team?*  
-***A:*** *I found out that two teams are enough and simple for making games.*
+***A:*** *I found out that two teams are just enough and simple for making games.*
 
 
 ### Few rules about moving prisoners to teams:
