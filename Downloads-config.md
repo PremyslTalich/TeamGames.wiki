@@ -6,8 +6,8 @@ Prefix | Description
 `[GameStart]` | Sound file played on game start
 `[GameEnd <team = none|red|blue>]` | Sound file played on game end (`<team>` won the game)
  | 
-`[PlayerSkin <team = none|red|blue>]` | Model file used as a player skin for players in `<team>`
-`[TeamOverlay <team = none|red|blue>]` | Material file used as an overlay for players in `<team>`
+`[PlayerSkin <team = red|blue>]` | Model file used as a player skin for players in `<team>`
+`[TeamOverlay <team = red|blue>]` | Material file used as an overlay for players in `<team>`
 `[RebelSound]` | Sound file played when somebody became a rebel
  | 
 `[Mark <team = red|blue> <vertical offset> <scale>]` | Material file used for `<team>` mark
