@@ -25,6 +25,7 @@ But most games are made in both types.
 - Reload battle
 - Taser mania *(CS:GO only)*
 
+### Commands
 
 Player command | Description
 ------ | -----------
