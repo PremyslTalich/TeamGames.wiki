@@ -12,7 +12,7 @@
 * [Logs](Logs)
 
 ## Developers
-* Api site
+* [Api site](http://www.teamgames.ga/)
 * Module templates
   * [Teams](Teams)
   * [Games](Games)
