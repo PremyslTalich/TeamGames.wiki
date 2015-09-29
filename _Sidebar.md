@@ -1,6 +1,6 @@
 # [TeamGames](Home)
 
-**[TeamGames](Home)**
+> **[TeamGames](Home)**
 ---
 
 ## Features
