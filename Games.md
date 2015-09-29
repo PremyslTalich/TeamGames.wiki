@@ -49,3 +49,5 @@ ConVar | Description
 `tg_game_killscore` | How many score points will prisoner get for killing enemy in team game? *(Only for CS:GO)*
  | 
 `tg_player_selfdmg` | Allow prisoners self damage? <br/> `0` = No self damage <br/> `1` = Allow self damage, but not in game <br/> `2` = Allow self damage, even in game
+
+**P.S.:** You can see who started the game in user console.
