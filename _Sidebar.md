@@ -12,7 +12,7 @@
 * [TG menu & Modules config](Module-config)
 * [Downloads config](Downloads-config)
 * [Logs](Logs)
-* [FAQ](FAQ)
+* **[FAQ](FAQ)**
 
 ## Developers
 * [Api site](http://www.teamgames.ga/)
