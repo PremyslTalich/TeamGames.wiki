@@ -10,6 +10,7 @@ TeamGames provides you two teams, red team and blue team.
 
 1. Only wardens (CTs - not warden plugin, although this could be done via `TG_Warden` module) can move prisoners to TG teams (through TG menu).
 2. Admins with access to `sm_teamgames` can use TG menu and so can move prisoners to TG teams.
+3. TG teams are locked (no moving allowed) during TG game.
 
 ### Teams settings
 ConVar | Description
