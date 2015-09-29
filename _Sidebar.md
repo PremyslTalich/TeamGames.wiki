@@ -1,4 +1,7 @@
 # [TeamGames](Home)
+
+---
+
 ## Features
 * [Teams](Teams)
 * [Games](Games)
