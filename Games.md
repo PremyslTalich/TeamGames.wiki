@@ -2,7 +2,7 @@ TeamGames has two types of games
 * **FiftyFifty** - Red prisoners against Blue prisoners (equal numbers by default, could be changed via `tg_game_checkteams`).
 * **RedOnly** - Only Red prisoners are allowed.
 
-But most games are made in both types. Also players can list games and choose preffered one with command `sm_games`.
+But most games are made in both types.
 
 ### Official games list
 
@@ -24,6 +24,16 @@ But most games are made in both types. Also players can list games and choose pr
 - Pistol zoom battle
 - Reload battle
 - Taser mania *(CS:GO only)*
+
+
+Player command | Description
+------ | -----------
+`sm_games` | List all loaded games (you can also choose preffered one).
+
+Admin command | Description
+------ | -----------
+`sm_stoptg` | Stop current TG game.
+
 
 ### Settings
 
