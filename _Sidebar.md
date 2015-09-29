@@ -12,6 +12,8 @@
 * [Logs](Logs)  
 
 ## Developers
-* [Home](Home)  
-* [Teams](Teams)  
+* Templates
+  * [Teams](Teams)  
+  * [Games](Games)  
+* [Games](Games)  
 * [Games](Games)  
