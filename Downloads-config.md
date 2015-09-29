@@ -1,4 +1,4 @@
-TeamGames uses [DTC](https://github.com/KissLick/DownloadTableConfig) to manage downloads.
+TeamGames uses [DTC](https://github.com/KissLick/DownloadTableConfig) to manage files and downloads.
 
 Prefix | Description
 ------ | -----------
