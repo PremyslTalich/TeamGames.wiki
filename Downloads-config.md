@@ -35,8 +35,6 @@ forward TG_OnDownloadFile(String:file[], String:prefixName[], Handle:args, &bool
 [GameEnd RedTeam]   sound/sm_hosties/noscopestart1.mp3
 [GameEnd BlueTeam] 	sound/sm_hosties/noscopestart1.mp3
 
-[RebelSound] sound/tg/jetorebel.mp3
-
 [PlayerSkin Red] models/player/prisoner/prisoner_red_fix.mdl
 	models/player/prisoner/prisoner_red_fix.dx90.vtx
 	models/player/prisoner/prisoner_red_fix.phy
@@ -56,6 +54,15 @@ forward TG_OnDownloadFile(String:file[], String:prefixName[], Handle:args, &bool
 	materials/models/player/prisoner_blue/prisoner.vmt
 	materials/models/player/prisoner_blue/prisoner.vtf
 	materials/models/player/prisoner_blue/prisoner_n.vtf
+
+
+[TeamOverlay Red] materials/overlays/teamgames/cervenytym.vmt
+	materials/overlays/teamgames/cervenytym.vtf
+
+[TeamOverlay Blue] materials/overlays/teamgames/modrytym.vmt
+	materials/overlays/teamgames/modrytym.vtf
+
+[RebelSound] sound/tg/jetorebel.mp3
 
 [Mark Red 12.0 0.125] materials/decals/custom/redstar.vmt
 	materials/decals/custom/redstar.vtf
