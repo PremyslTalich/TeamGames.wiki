@@ -1,12 +1,4 @@
 ## Games
-tg_game_roundlimit
-> 
-
-
-> 
-
-
-> 
 
 ## Teams
 
