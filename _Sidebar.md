@@ -18,7 +18,7 @@
   * [Teams](Teams)
   * [Games](Games)
 * Examples
-  * [Simple KnifeFight game](TG_SimpleKnifeFight)
+  * [Simple KnifeFight game](Simple-KnifeFight)
   * [Games](Games)
 * Frequent features
   * [Games](Games)
