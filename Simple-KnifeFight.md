@@ -226,7 +226,7 @@ public TG_OnMenuSelected(TG_ModuleType:type, const String:sID[], client)
 // Game preparation started
 public TG_OnGamePrepare(const String:sID[], client, const String:gameSettings[], Handle:dataPack)
 {
-	// Check is it's your game
+	// Check if it's your game
 	if (!StrEqual(sID, GAME_ID))
 		return;
 
