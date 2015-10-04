@@ -15,7 +15,7 @@
 ## Developers
 * [Api site](http://www.teamgames.ga/)
 * Module templates
-  * [Teams](Teams)
+  * [FiftyFifty game](https://github.com/KissLick/TeamGames/blob/master/addons/sourcemod/scripting/modules/examples%20and%20templates/Template_FiftyFiftyGame.sp)
   * [Games](Games)
 * Examples
   * [Simple KnifeFight game](Simple-KnifeFight)
