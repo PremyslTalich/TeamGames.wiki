@@ -18,7 +18,7 @@
   * [Teams](Teams)
   * [Games](Games)
 * Examples
-  * [Game TG_SimpleKnifeFight](https://github.com/KissLick/TeamGames/blob/master/addons/sourcemod/scripting/modules/examples%20and%20templates/TG_SimpleKnifeFight.sp)
+  * [TG_SimpleKnifeFight](https://github.com/KissLick/TeamGames/blob/master/addons/sourcemod/scripting/modules/examples%20and%20templates/TG_SimpleKnifeFight.sp)
   * [Games](Games)
 * Frequent features
   * [Games](Games)
