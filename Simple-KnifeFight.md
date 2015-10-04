@@ -2,7 +2,7 @@ Say, we want to create a simple knife fight game. First of all, you will need to
 
 ---
 
-Now we can move to creating the knife fight game. So let's start from a scratch.
+Now we can move to creating the knife fight game. So let's start from scratch.
 ```SourcePawn
 #include <sourcemod>
 
