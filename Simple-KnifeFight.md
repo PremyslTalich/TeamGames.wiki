@@ -173,7 +173,7 @@ public TG_OnMenuSelected(TG_ModuleType:type, const String:sID[], client)
 	}
 }
 ```
-And the last step, to finish our game. We need to use forward `TG_OnGamePrepare` and prepare player for the game.
+As the last step, to finish our game, we need to use forward `TG_OnGamePrepare` and prepare players for the game.
 ```SourcePawn
 #include <sourcemod>
 #include <teamgames>
