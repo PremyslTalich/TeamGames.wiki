@@ -17,7 +17,7 @@
 * Module templates
   * [FiftyFifty game](https://github.com/KissLick/TeamGames/blob/master/addons/sourcemod/scripting/modules/examples%20and%20templates/Template_FiftyFiftyGame.sp)
   * [Games](Games)
-* Examples
+* Commented examples
   * [Simple KnifeFight game](Simple-KnifeFight)
   * [Games](Games)
 * Frequent features
