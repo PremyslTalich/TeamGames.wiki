@@ -1,7 +1,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [TeamGames](Home)
 ===
 
-## Features
+## Server masters
 * [Teams](Teams)
 * [Games](Games)
 * [Marks](Marks)
