@@ -55,9 +55,8 @@ public Plugin:myinfo =
 public OnLibraryAdded(const String:name[])
 {
 	if (StrEqual(name, "TeamGames")) {
-			// Register your game
-			TG_RegGame(GAME_ID);
-		}
+		// Register your game
+		TG_RegGame(GAME_ID);
 	}
 }
 
@@ -93,9 +92,7 @@ public OnPluginStart()
 public OnLibraryAdded(const String:name[])
 {
 	if (StrEqual(name, "TeamGames")) {
-		if (!TG_IsModuleReged(TG_Game, GAME_ID)) {
-			TG_RegGame(GAME_ID);
-		}
+		TG_RegGame(GAME_ID);
 	}
 }
 
@@ -138,9 +135,7 @@ public OnPluginStart()
 public OnLibraryAdded(const String:name[])
 {
 	if (StrEqual(name, "TeamGames")) {
-		if (!TG_IsModuleReged(TG_Game, GAME_ID)) {
-			TG_RegGame(GAME_ID);
-		}
+		TG_RegGame(GAME_ID);
 	}
 }
 
@@ -193,9 +188,7 @@ public OnPluginStart()
 public OnLibraryAdded(const String:name[])
 {
 	if (StrEqual(name, "TeamGames")) {
-		if (!TG_IsModuleReged(TG_Game, GAME_ID)) {
-			TG_RegGame(GAME_ID);
-		}
+		TG_RegGame(GAME_ID);
 	}
 }
 
