@@ -67,7 +67,7 @@ public OnPluginEnd()
 }
 ```
 
-To let TeamGames know your menu item's name, just use forward `TG_AskModuleName`. This forward is called everytime TeamGames needs to know the module (menu item or menu item) name (e.g. somebody opened TG menu). And of course, everything in TeamGames should be translatable, so use [translations](https://wiki.alliedmods.net/Translations_%28SourceMod_Scripting%29), it's really simple ;-)
+To let TeamGames know your menu item's name, just use forward `TG_AskModuleName`. This forward is called everytime TeamGames needs to know the module (game or menu item) name (e.g. somebody opened TG menu). And of course, everything in TeamGames should be translatable, so use [translations](https://wiki.alliedmods.net/Translations_%28SourceMod_Scripting%29), it's really simple ;-)
 ```SourcePawn
 #include <sourcemod>
 #include <teamgames>
