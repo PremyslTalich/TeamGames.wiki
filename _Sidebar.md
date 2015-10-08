@@ -20,7 +20,7 @@
   * [Menu item](https://github.com/KissLick/TeamGames/blob/master/addons/sourcemod/scripting/modules/examples%20and%20templates/Template_MenuItem.sp)
 * Commented examples
   * [Simple KnifeFight game](Simple-KnifeFight)
-  * [Games](Games)
+  * [Simple bomb spawner](Simple-bomb-spawner)
 * Frequent features
   * [Games](Games)
   * [Games](Games)
