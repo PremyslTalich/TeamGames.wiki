@@ -72,7 +72,7 @@ To let TeamGames know your menu item's name, just use forward `TG_AskModuleName`
 #include <sourcemod>
 #include <teamgames>
 
-#define ITEM_ID	"BombSpawner"
+#define ITEM_ID	"BombSpawner-Raska"
 
 public Plugin:myinfo =
 {
@@ -129,7 +129,7 @@ The next step is the use of forward `TG_OnMenuSelected`. Here we can "catch" whe
 #include <sourcemod>
 #include <teamgames>
 
-#define ITEM_ID	"BombSpawner"
+#define ITEM_ID	"BombSpawner-Raska"
 
 public Plugin:myinfo =
 {
