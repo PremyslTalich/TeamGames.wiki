@@ -18,6 +18,7 @@
   * [FiftyFifty game](https://github.com/KissLick/TeamGames/blob/master/addons/sourcemod/scripting/modules/examples%20and%20templates/Template_FiftyFiftyGame.sp)
   * [Both types game](https://github.com/KissLick/TeamGames/blob/master/addons/sourcemod/scripting/modules/examples%20and%20templates/Template_BothTypesGame.sp)
   * [Menu item](https://github.com/KissLick/TeamGames/blob/master/addons/sourcemod/scripting/modules/examples%20and%20templates/Template_MenuItem.sp)
+  * [Translations template](https://github.com/KissLick/TeamGames/blob/master/addons/sourcemod/scripting/modules/examples%20and%20templates/Template.phrases.txt)
 * Commented examples
   * [Simple game](Simple-KnifeFight)
   * [Simple menu item](Simple-bomb-spawner)
