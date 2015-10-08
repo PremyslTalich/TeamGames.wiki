@@ -115,7 +115,7 @@ public TG_AskModuleName(TG_ModuleType:type, const String:id[], client, String:na
 				status = TG_Inactive;
 			}
 
-			// remove the menu item when player has less than 50 HP
+			// don't show the menu item when player has less than 50 HP
 			if (GetClientHealth(client) < 50) {
 				status = TG_Disabled;
 			}
