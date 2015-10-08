@@ -19,8 +19,8 @@
   * [Both types game](https://github.com/KissLick/TeamGames/blob/master/addons/sourcemod/scripting/modules/examples%20and%20templates/Template_BothTypesGame.sp)
   * [Menu item](https://github.com/KissLick/TeamGames/blob/master/addons/sourcemod/scripting/modules/examples%20and%20templates/Template_MenuItem.sp)
 * Commented examples
-  * [Simple KnifeFight game](Simple-KnifeFight)
-  * [Simple bomb spawner](Simple-bomb-spawner)
+  * [Simple game](Simple-KnifeFight)
+  * [Simple menu item](Simple-bomb-spawner)
 * Frequent features
   * [Games](Games)
   * [Games](Games)
