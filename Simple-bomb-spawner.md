@@ -101,7 +101,7 @@ public OnPluginEnd()
 	TG_RemoveMenuItem(ITEM_ID);
 }
 
-// TeamGames core ask for menu item/menu item name (probably somebody opened TG menu)
+// TeamGames core ask for game/menu item name (probably somebody opened TG menu)
 public TG_AskModuleName(TG_ModuleType:type, const String:id[], client, String:name[], maxSize, &TG_MenuItemStatus:status)
 {
 	// Check if it's your menu item
