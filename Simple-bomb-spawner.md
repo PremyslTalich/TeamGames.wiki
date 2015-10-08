@@ -105,7 +105,7 @@ public OnPluginEnd()
 public TG_AskModuleName(TG_ModuleType:type, const String:id[], client, String:name[], maxSize, &TG_MenuItemStatus:status)
 {
 	// Check if it's your menu item
-	if (type == TG_Game && StrEqual(id, ITEM_ID)) {
+	if (type == TG_MenuItem && StrEqual(id, ITEM_ID)) {
 		Format(name, maxSize, "%T", "SpawnBomb", client);
 
 		if (client > 0 && client <= MaxClients && IsClientInGame(client)) {
@@ -178,7 +178,7 @@ public TG_AskModuleName(TG_ModuleType:type, const String:id[], client, String:na
 public TG_OnMenuSelected(TG_ModuleType:type, const String:id[], client)
 {
 	// Check if it's your menu item
-	if (type == TG_Game && StrEqual(id, ITEM_ID)) {
+	if (type == TG_MenuItem && StrEqual(id, ITEM_ID)) {
 		new Float:position[3];
 		GetClientAbsOrigin(client, position);
 
