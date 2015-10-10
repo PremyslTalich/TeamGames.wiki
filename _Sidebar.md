@@ -23,6 +23,6 @@
 * Commented examples
   * [Simple FiftyFifty game](Simple-KnifeFight)
   * [Simple menu item](Simple-bomb-spawner)
-* Frequent features
+* How To's
   * [Game settings](Game-settings)
   * [#02]()
