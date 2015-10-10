@@ -24,5 +24,5 @@
   * [Simple FiftyFifty game](Simple-KnifeFight)
   * [Simple menu item](Simple-bomb-spawner)
 * Frequent features
-  * [#01]()
+  * [Game settings](Game-settings)
   * [#02]()
