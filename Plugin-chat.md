@@ -1,4 +1,4 @@
-To make it short, use [ColorVariables](https://github.com/KissLick/ColorVariables) and `CLoadPluginConfig`, why?
+To make it short, use [ColorVariables](https://github.com/KissLick/ColorVariables) and `CLoadPluginConfig("TeamGames");`, why?
 - Server master can easily change colors
 - Your plugin will use the exact same colors as TeamGames
 - Your plugin will use TeamGames chat prefix
