@@ -25,4 +25,4 @@
   * [Simple menu item](Simple-bomb-spawner)
 * How To's
   * [Game settings](Game-settings)
-  * [#02]()
+  * [Plugin chat](Plugin-chat)
