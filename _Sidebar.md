@@ -2,27 +2,28 @@
 ===
 
 ## Server masters
-* [Teams](Teams)
-* [Games](Games)
-* [Marks](Marks)
-* [Fences](Fences)
-* [Commands](Commands)
-* [Chat & ColorVariables config](Chat-&-ColorVariables-config)
-* [TG menu & Modules config](Module-config)
-* [Downloads config](Downloads-config)
-* [Logs](Logs)
+- [Teams](Teams)
+- [Games](Games)
+- [Marks](Marks)
+- [Fences](Fences)
+- [Commands](Commands)
+- [Chat & ColorVariables config](Chat-&-ColorVariables-config)
+- [TG menu & Modules config](Module-config)
+- [Downloads config](Downloads-config)
+- [Logs](Logs)
 
 ## Developers
-* [How does it work](How-does-it-work) !!
-* [Api site](http://www.teamgames.ga/)
-* Module templates
-  * [FiftyFifty game](https://github.com/KissLick/TeamGames/blob/master/addons/sourcemod/scripting/modules/examples%20and%20templates/Template_FiftyFiftyGame.sp)
-  * [Both types game](https://github.com/KissLick/TeamGames/blob/master/addons/sourcemod/scripting/modules/examples%20and%20templates/Template_BothTypesGame.sp)
-  * [Menu item](https://github.com/KissLick/TeamGames/blob/master/addons/sourcemod/scripting/modules/examples%20and%20templates/Template_MenuItem.sp)
-  * [Translations template](https://github.com/KissLick/TeamGames/blob/master/addons/sourcemod/scripting/modules/examples%20and%20templates/Template.phrases.txt)
-* Commented examples
-  * [Simple FiftyFifty game](Simple-KnifeFight)
-  * [Simple menu item](Simple-bomb-spawner)
-* How To's
-  * [Game settings](Game-settings)
-  * [Plugin chat](Plugin-chat)
+- [How does it work](How-does-it-work) !!
+- [Api site](http://www.teamgames.ga/)
+- Module templates
+  - [FiftyFifty game](https://github.com/KissLick/TeamGames/blob/master/addons/sourcemod/scripting/modules/examples%20and%20templates/Template_FiftyFiftyGame.sp)
+  - [Both types game](https://github.com/KissLick/TeamGames/blob/master/addons/sourcemod/scripting/modules/examples%20and%20templates/Template_BothTypesGame.sp)
+  - [Menu item](https://github.com/KissLick/TeamGames/blob/master/addons/sourcemod/scripting/modules/examples%20and%20templates/Template_MenuItem.sp)
+  - [Translations template](https://github.com/KissLick/TeamGames/blob/master/addons/sourcemod/scripting/modules/examples%20and%20templates/Template.phrases.txt)
+- Commented examples
+  - [Simple FiftyFifty game](Simple-KnifeFight)
+  - [Simple menu item](Simple-bomb-spawner)
+- How To's
+  - [Game settings](Game-settings)
+  - [Plugin chat](Plugin-chat)
+  - [Module logs](Modules-logs)
