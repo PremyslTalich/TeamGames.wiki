@@ -1,5 +1,3 @@
-*note: gotta give this some form...*
-
 ## Modules in TeamGames
 TeamGames is very open modular system, there is almost no privacy. 
 - Modules are games or menu items
