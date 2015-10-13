@@ -26,4 +26,3 @@
 - How To's
   - [Game settings](Game-settings)
   - [Plugin chat](Plugin-chat)
-  - [Module logs](Modules-logs)
