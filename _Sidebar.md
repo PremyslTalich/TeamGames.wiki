@@ -26,3 +26,5 @@
 - How To's
   - [Game settings](Game-settings)
   - [Plugin chat](Plugin-chat)
+  - [Files in modules](Files-in-modules)
+  - [Map triggers](Map-triggers)
