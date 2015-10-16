@@ -1,6 +1,6 @@
-TeamGames uses [[DTC] DownloadTableConfig](https://github.com/KissLick/DownloadTableConfig) include to manage all files and downloads and also allows modules to use it as well.
+TeamGames uses [[DTC] DownloadTableConfig](https://github.com/KissLick/DownloadTableConfig) include to manage all files and downloads and also allows modules to use it as well. With this, it's pretty easy to use files in modules.
 
-Example:
+**Example:**
 ```SourcePawn
 public TG_OnDownloadFile(String:file[], String:prefixName[], Handle:args, &bool:known)
 {
