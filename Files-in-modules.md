@@ -25,3 +25,5 @@ public TG_OnDownloadFile(String:file[], String:prefixName[], Handle:args, &bool:
 	}
 }
 ```
+
+Btw. to use [[DTC]](https://github.com/KissLick/DownloadTableConfig)functions, you need to include [[DTC]](https://github.com/KissLick/DownloadTableConfig).
