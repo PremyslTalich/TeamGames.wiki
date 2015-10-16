@@ -13,7 +13,7 @@
 - [Logs](Logs)
 
 ## Developers
-- [How does it work](How-does-it-work) !!
+- [How does it work](How-does-it-work)
 - [Api site](http://www.teamgames.ga/)
 - Module templates
   - [FiftyFifty game](https://github.com/KissLick/TeamGames/blob/master/addons/sourcemod/scripting/modules/examples%20and%20templates/Template_FiftyFiftyGame.sp)
