@@ -13,6 +13,7 @@ public TG_OnDownloadFile(String:file[], String:prefixName[], Handle:args, &bool:
 	}
 	
 	if (StrEqual(prefixName, "MyModuleMaterial", false)) {
+		ReplaceStringEx(file, PLATFORM_MAX_PATH, "materials/", "");
 		PrecacheDecal(file);
 		strcopy(g_Material, sizeof(g_Material), file);
 		
