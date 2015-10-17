@@ -14,5 +14,5 @@ Entity target name prefix | Event | TeamGames action
 - `[TG_TEAM RedTeam] MyTeamSwtichingTrigger`
 - `[TG_FENCE] MyFence`
 
-  
+<br/>
 *Note: Module TG_PermanentFences uses `[TG_FENCE]`.*
