@@ -15,4 +15,4 @@ Entity target name prefix | Event | TeamGames action
 - `[TG_FENCE] MyFence`
 
 <br/>
-*Note: Module TG_PermanentFences uses `[TG_FENCE]`.*
+*Note: Module [Permanent fences](https://github.com/KissLick/TeamGames/blob/master/addons/sourcemod/scripting/modules/TG_PermanentFences.sp) uses `[TG_FENCE]`.*
