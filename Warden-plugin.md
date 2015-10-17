@@ -1,2 +1,2 @@
-Many Jail mod servers use [Warden plugin](https://forums.alliedmods.net/showthread.php?t=157860) and to make TeamGames work with it, I made a TG Warden module.
+Many Jail mod servers use [Warden plugin](https://forums.alliedmods.net/showthread.php?t=157860) and to make TeamGames work with it, I made a [TG Warden module](https://github.com/KissLick/TeamGames/blob/master/addons/sourcemod/scripting/modules/TG_Warden.sp).
 
