@@ -4,6 +4,7 @@ Many Jail mod servers use [Warden plugin](https://forums.alliedmods.net/showthre
 It restrict these actions:
 - Open TeamGames menu
 - Start game
+- Select menu item
 - Spawn fence *(optional)*
 - Spawn marks *(optional)*
 
