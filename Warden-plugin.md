@@ -1,1 +1,2 @@
-init
+Many Jail mod servers use [Warden plugin](https://forums.alliedmods.net/showthread.php?t=157860) and to make TeamGames work with it, I made a TG Warden module.
+
