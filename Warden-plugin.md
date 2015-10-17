@@ -8,6 +8,7 @@ It restrict these actions:
 - Spawn marks *(optional)*
 
 <br/>
+
 ConVar | Description
 ------ | -----------
 `sm_tg_warden_mark` | Only warden can use TG marks.
