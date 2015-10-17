@@ -5,3 +5,10 @@ It restrict these actions:
 - Start game
 - Spawn fence *(optional)*
 - Spawn marks *(optional)*
+
+ConVar | Description
+------ | -----------
+`sm_tg_warden_mark` | Only warden can use TG marks.
+`sm_tg_warden_fence` | Only warden can use TG fence.
+
+*Note: Admins with access to command `sm_teamgames` are treated like warden.*
