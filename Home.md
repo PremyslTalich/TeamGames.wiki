@@ -10,6 +10,7 @@ Modular SourceMod plugin system for CS:S/CS:GO JailBreak servers with many featu
 - Customize [TeamGames menu](Module-config) as you wish
 - Using [[DTC] DownloadTableConfig](https://github.com/KissLick/DownloadTableConfig) to easily handle files and downloads
 - Keep [logs](Logs) of TeamGames activities
+- [Warden plugin](Warden-plugin) support
 - Wide API for plugin developers
 
 ##Games
