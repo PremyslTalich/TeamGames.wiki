@@ -15,7 +15,7 @@
 
 ## Developers
 - [How does it work](How-does-it-work)
-- [Api site](http://www.teamgames.ga/)
+- [Api site](http://www.teamgames.ga/teamgames)
 - Module templates
   - [FiftyFifty game](https://github.com/KissLick/TeamGames/blob/master/addons/sourcemod/scripting/modules/examples%20and%20templates/Template_FiftyFiftyGame.sp)
   - [Both types game](https://github.com/KissLick/TeamGames/blob/master/addons/sourcemod/scripting/modules/examples%20and%20templates/Template_BothTypesGame.sp)
