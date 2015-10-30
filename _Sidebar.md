@@ -2,6 +2,7 @@
 ===
 
 ## Server masters
+- [Installation guide](Installation-guide)
 - [Teams](Teams)
 - [Games](Games)
 - [Marks](Marks)
