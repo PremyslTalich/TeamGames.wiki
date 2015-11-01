@@ -3,8 +3,8 @@ Many Jail mod servers use [Warden plugin](https://forums.alliedmods.net/showthre
 <br/>
 With Warden module, you can restrict these actions:
 - Open TeamGames menu
-- Set TG teams
-- Start TG game
+- Set TeamGames teams
+- Start TeamGames game
 - Spawn marks
 - Spawn fence
 
