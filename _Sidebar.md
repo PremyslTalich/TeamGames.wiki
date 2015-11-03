@@ -13,7 +13,7 @@
 - [Downloads config](Downloads-config)
 - [Logs](Logs)
 - Modules
-  - [Warden plugin](Warden-plugin)
+  - [Warden](Warden-plugin)
 
 ## Developers
 - [How does it work](How-does-it-work)
