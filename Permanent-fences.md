@@ -1,4 +1,4 @@
-This module basicaly extends TeamGames fences, so you can make permanent fences.
+This module basicaly extends TeamGames fences, so you can make permanent fences. It's highly recommended to [override access](https://github.com/KissLick/TeamGames/wiki/Module-config#overriding-menu-items-access) to this module for admins only.
 
 <br/>
 
