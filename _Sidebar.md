@@ -12,7 +12,8 @@
 - [TG menu & Modules config](Module-config)
 - [Downloads config](Downloads-config)
 - [Logs](Logs)
-- [Warden plugin](Warden-plugin)
+- Modules
+  - [Warden plugin](Warden-plugin)
 
 ## Developers
 - [How does it work](How-does-it-work)
