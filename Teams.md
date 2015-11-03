@@ -1,6 +1,6 @@
 TeamGames provides you two teams, red team and blue team.
 
-![TeamGames teams](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/screenshots/teams.jpg)
+![TeamGames teams](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/wiki/teams.jpg)
 
 ***Q:*** *Why only two team?*  
 ***A:*** *I found out that two teams are just right and simple for making games.*
