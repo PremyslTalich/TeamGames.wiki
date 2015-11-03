@@ -1,5 +1,5 @@
 Wardens can spawn a square fence for prisoners (through TG fences menu).
-![fence](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/screenshots/fence.jpg)
+![fence](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/wiki/fence.jpg)
 
 ###Fences settings
 
