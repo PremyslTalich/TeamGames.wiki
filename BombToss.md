@@ -14,7 +14,7 @@ This module allows wardens to spawn special bombs and target for bombtoss.
 
 **!!! INCLUDE SOME PICS !!!**
 
-
----
-
-***Note:*** *Also this module prevents prisoners from picking up more than just one bomb*
+ConVar | Description
+------ | -----------
+`sm_tg_bombtoss_onebomb` | Prisoners can carry only one bomb. This is not just for this plugin, but for all bombs on server.
+`sm_tg_bombtoss_maxbombs` | Maximum number of bombs spawned at once.
