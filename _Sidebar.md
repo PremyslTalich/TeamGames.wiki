@@ -14,7 +14,7 @@
 - [Logs](Logs)
 - Modules
   - [Warden](Warden-plugin)
-  - [Permanent fences](Permanent-fences) !
+  - [Permanent fences](Permanent-fences)
   - [BombToss](BombToss) !
 
 ## Developers
