@@ -12,7 +12,7 @@ This module allows wardens to spawn special bombs and target for bombtoss.
   - Aiming on target will show the nearest and the furthest droped bomb (distance and player)
   - Shooting target will delete it (wardens only)
 
-**!!! INCLUDE SOME PICS !!!**
+![BombToss](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/wiki/bombtoss.jpg)
 
 ConVar | Description
 ------ | -----------
