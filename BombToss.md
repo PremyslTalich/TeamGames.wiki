@@ -18,3 +18,7 @@ ConVar | Description
 ------ | -----------
 `sm_tg_bombtoss_onebomb` | Prisoners can carry only one bomb. This is not just for this plugin, but for all bombs on server.
 `sm_tg_bombtoss_maxbombs` | Maximum number of bombs spawned at once.
+
+<br/>
+File prefix `[BombToss-Target]`
+- Example: `[BombToss-Target] models/ks/tg/bombtoss_flag.mdl`
