@@ -4,7 +4,7 @@ image
 
 Mark
 
-**Config example:**
+**Config format** [Config example](https://github.com/KissLick/TeamGames/blob/master/addons/sourcemod/configs/teamgames/moremarks.cfg)
 ```
 init
 ```
