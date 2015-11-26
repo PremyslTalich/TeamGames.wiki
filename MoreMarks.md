@@ -1,4 +1,4 @@
-MoreMarks module allows you to have more than just simple sprite mark (TeamGames default marks), but use few entities and even combine them to create your unique marks.
+MoreMarks module allows you to have more than just simple sprite mark (TeamGames default marks), but use few different types and even combine them to create your unique marks.
 
 image
 
