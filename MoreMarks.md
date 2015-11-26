@@ -27,10 +27,7 @@ Mark
 		{
 			"ComponentProperty_1" "value"
 			"ComponentProperty_2" "value"
-		}
-		"MarkComponent_2"
-		{
-			"ComponentProperty_1" "value"
+			"ComponentProperty_3" "value"
 		}
 	}
 }
