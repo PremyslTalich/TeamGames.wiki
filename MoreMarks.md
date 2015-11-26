@@ -6,5 +6,32 @@ Mark
 
 **Config format** - *[example](https://github.com/KissLick/TeamGames/blob/master/addons/sourcemod/configs/teamgames/moremarks.cfg)*
 ```
-init
+"MoreMarks"
+{
+	"red" // Red mark definition
+	{
+		"MarkComponent_1"
+		{
+			"ComponentProperty_1" "value"
+			"ComponentProperty_2" "value"
+		}
+		"MarkComponent_2"
+		{
+			"ComponentProperty_1" "value"
+		}
+	}
+	
+	"blue" // Blue mark definition
+	{
+		"MarkComponent_1"
+		{
+			"ComponentProperty_1" "value"
+			"ComponentProperty_2" "value"
+		}
+		"MarkComponent_2"
+		{
+			"ComponentProperty_1" "value"
+		}
+	}
+}
 ```
