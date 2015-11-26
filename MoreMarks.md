@@ -4,7 +4,7 @@ image
 
 Mark
 
-**Config format** - *[example](https://github.com/KissLick/TeamGames/blob/master/addons/sourcemod/configs/teamgames/moremarks.cfg)*
+### Config format - *[example](https://github.com/KissLick/TeamGames/blob/master/addons/sourcemod/configs/teamgames/moremarks.cfg)*
 ```SourcePawn
 "MoreMarks"
 {
