@@ -48,12 +48,12 @@ Property | Default value | Description
 `radius`    | `75` | Radius
 `beamcount-min`    | `6` | Beams min count
 `beamcount-max`    | `8` | Beams max count
-`thickness-min`    | `2.0` | Beam thickness min
-`thickness-max`    | `6.0` | Beam thickness max
-`lifetime-min`    | `0.2` | Beam life time min
-`lifetime-max`    | `0.4` | Beam life time max
-`interval-min`    | `0.1` | Beam spawn interval min
-`interval-max`    | `0.2` | Beam spawn interval max 
+`thickness-min`    | `2.0` | Beam min thickness
+`thickness-max`    | `6.0` | Beam max thickness
+`lifetime-min`    | `0.2` | Beam min life time
+`lifetime-max`    | `0.4` | Beam max life time
+`interval-min`    | `0.1` | Beam min spawn interval
+`interval-max`    | `0.2` | Beam max spawn interval 
 <br/>
 
 #### SmokeStack - *[picture](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/wiki/MoreMarks/smokestack.jpg)*
