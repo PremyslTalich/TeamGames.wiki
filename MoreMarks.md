@@ -35,8 +35,10 @@ Mark
 
 ### Mark components
 
-#### Model
 ![model](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/wiki/MoreMarks/model.jpg)
+![tesla](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/wiki/MoreMarks/tesla.jpg)
+
+#### Model
 
 #### Tesla
 
