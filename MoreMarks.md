@@ -43,7 +43,7 @@ Mark
 #### Tesla - *[picture](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/wiki/MoreMarks/tesla.jpg)*
 Property | Default value | Description
 -------- | ------------- | -----------
-`material`    | `sprites/physbeam.vmt` | Beams material
+`material`    | `materials/sprites/physbeam.vmt` | Beams material
 `color`    | `255 255 255` | Render color
 `radius`    | `75` | Radius
 `beamcount-min`    | `6` | Beams min count
