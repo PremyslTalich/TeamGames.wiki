@@ -15,8 +15,8 @@
 - Modules
   - [Warden](Warden-plugin)
   - [Permanent fences](Permanent-fences)
-  - [BombToss](BombToss)
   - [MoreMarks](MoreMarks)
+  - [BombToss](BombToss)
 
 ## Developers
 - [How does it work](How-does-it-work)
