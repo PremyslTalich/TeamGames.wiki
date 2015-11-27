@@ -4,12 +4,6 @@ image
 
 Mark
 
-
-Property |     | Description
--------- | --- | -----------
-`asd`    | sa  | asd
-
-
 ### Config format - *[example](https://github.com/KissLick/TeamGames/blob/master/addons/sourcemod/configs/teamgames/moremarks.cfg)*
 ```SourcePawn
 "MoreMarks"
