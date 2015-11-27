@@ -35,22 +35,18 @@ Mark
 
 ### Mark components
 
-![model](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/wiki/MoreMarks/model.jpg)
-![circle](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/wiki/MoreMarks/circle.jpg)
-![tesla](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/wiki/MoreMarks/tesla.jpg)
+#### Model - *[Pic.](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/wiki/MoreMarks/model.jpg)*
 
-#### Model
+#### Tesla - *[Pic.](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/wiki/MoreMarks/tesla.jpg)*
 
-#### Tesla
+#### SmokeStack - *[Pic.](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/wiki/MoreMarks/smokestack.jpg)*
 
-#### SmokeStack
+#### Steam - *[Pic.](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/wiki/MoreMarks/steam.jpg)*
 
-#### Steam
+#### SpotLight - *[Pic.](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/wiki/MoreMarks/spotlight.jpg)*
 
-#### SpotLight
+#### Beam - *[Pic.](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/wiki/MoreMarks/beam.jpg)*
 
-#### Beam
+#### Circle - *[Pic.](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/wiki/MoreMarks/circle.jpg)*
 
-#### Circle
-
-#### Sprite
+#### Sprite - *[Pic.](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/wiki/MoreMarks/sprite.jpg)*
