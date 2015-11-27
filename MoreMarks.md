@@ -47,6 +47,20 @@ Property |     | Description
 
 
 #### Tesla - *[picture](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/wiki/MoreMarks/tesla.jpg)*
+Property | Default value | Description
+-------- | ------------- | -----------
+`material`    | `sprites/physbeam.vmt` | Beams material
+`color`    | `255 255 255` | Render color
+`radius`    | `75` | Radius
+`beamcount-min`    | `6` | Beams min count
+`beamcount-max`    | `8` | Beams max count
+`thickness-min`    | `2.0` | Beam thickness min
+`thickness-max`    | `6.0` | Beam thickness max
+`lifetime-min`    | `0.2` | Beam life time min
+`lifetime-max`    | `0.4` | Beam life time max
+`interval-min`    | `0.1` | Beam spawn interval min
+`interval-max`    | `0.2` | Beam spawn interval max 
+<br/>
 
 #### SmokeStack - *[picture](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/wiki/MoreMarks/smokestack.jpg)*
 
