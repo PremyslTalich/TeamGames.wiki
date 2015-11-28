@@ -38,7 +38,7 @@ Mark
 #### Model - *[picture](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/wiki/MoreMarks/model.jpg)*
 
 
-
+<br/>
 
 #### Tesla - *[picture](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/wiki/MoreMarks/tesla.jpg)*
 Property | Default value | Description
@@ -59,22 +59,51 @@ Property | Default value | Description
 #### SmokeStack - *[picture](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/wiki/MoreMarks/smokestack.jpg)*
 
 
+<br/>
 
 #### Steam - *[picture](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/wiki/MoreMarks/steam.jpg)*
 
 
+<br/>
 
 #### SpotLight - *[picture](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/wiki/MoreMarks/spotlight.jpg)*
 
-
+Property | Default value | Description
+-------- | ------------- | -----------
+`position` | `0 0 0` | SpotLight position (relative to mark position)
+`angles` | `-90 0 0` | SpotLight angles
+`playerangle` | `0` | Use creator's view angles
+`color` | `255 255 255` | SpotLight render color
+`alpha` | `150` | SpotLight render opacity (`0` - `255`)
+`width` | `8` | SpotLight widht
+`length` | `32` | SpotLight length
+<br/>
 
 #### Beam - *[picture](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/wiki/MoreMarks/beam.jpg)*
 
-
+Property | Default value | Description
+-------- | ------------- | -----------
+`material` | `` | Beam material
+`start` | `0 0 0` | Beam start position (relative to mark position)
+`end` | `0 0 48` | Beam end position (relative to mark position)
+`color` | `255 255 255` | Beam render color
+`alpha` | `255` | Beam render opacity (`0` - `255`)
+`width-start` | `1.0` | Beam start width
+`width-end` | `1.0` | Beam end width
+`amplitude` | `0.0` | Beam amplitude
+<br/>
 
 #### Circle - *[picture](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/wiki/MoreMarks/circle.jpg)*
 
-
+Property | Default value | Description
+-------- | ------------- | -----------
+`material` | `` | Cicrle beam material
+`position` | `0 0 0` | Circle origin position (relative to mark position)
+`radius` | `32.0` | Circle radius
+`color` | `255 255 255` | Circle render color
+`alpha` | `255` | Circle render opacity (`0` - `255`)
+`amplitude` | `0.0` | Circle beam amplitude
+<br/>
 
 #### Sprite - *[picture](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/wiki/MoreMarks/sprite.jpg)*
 
