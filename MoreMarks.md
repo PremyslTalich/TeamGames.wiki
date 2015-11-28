@@ -58,12 +58,29 @@ Property | Default value | Description
 
 #### SmokeStack - *[picture](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/wiki/MoreMarks/smokestack.jpg)*
 
+
+
 #### Steam - *[picture](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/wiki/MoreMarks/steam.jpg)*
+
+
 
 #### SpotLight - *[picture](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/wiki/MoreMarks/spotlight.jpg)*
 
+
+
 #### Beam - *[picture](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/wiki/MoreMarks/beam.jpg)*
+
+
 
 #### Circle - *[picture](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/wiki/MoreMarks/circle.jpg)*
 
+
+
 #### Sprite - *[picture](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/wiki/MoreMarks/sprite.jpg)*
+
+Property | Default value | Description
+-------- | ------------- | -----------
+`material` |  | Sprite material
+`position` | `0 0 0` | Sprite position (relative to mark position)
+`color` | `255 255 255` | Sprite render color
+`alpha` | `255` | Sprite render opacity (`0` - `255`)
