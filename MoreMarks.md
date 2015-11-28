@@ -83,7 +83,7 @@ Property | Default value | Description
 
 Property | Default value | Description
 -------- | ------------- | -----------
-`material` | `` | Beam material
+`material` | | Beam material
 `start` | `0 0 0` | Beam start position (relative to mark position)
 `end` | `0 0 48` | Beam end position (relative to mark position)
 `color` | `255 255 255` | Beam render color
@@ -97,7 +97,7 @@ Property | Default value | Description
 
 Property | Default value | Description
 -------- | ------------- | -----------
-`material` | `` | Cicrle beam material
+`material` | | Cicrle beam material
 `position` | `0 0 0` | Circle origin position (relative to mark position)
 `radius` | `32.0` | Circle radius
 `color` | `255 255 255` | Circle render color
