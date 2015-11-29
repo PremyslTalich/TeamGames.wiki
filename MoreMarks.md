@@ -35,12 +35,12 @@ Mark
 
 ### Mark components
 
-#### Model - *[picture](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/wiki/MoreMarks/model.jpg)*
+##### Model - *[picture](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/wiki/MoreMarks/model.jpg)*
 
 
 <br/>
 
-#### Tesla - *[picture](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/wiki/MoreMarks/tesla.jpg)*
+##### Tesla - *[picture](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/wiki/MoreMarks/tesla.jpg)*
 Property | Default value | Description
 -------- | ------------- | -----------
 `material`    | `materials/sprites/physbeam.vmt` | Beams material
@@ -56,17 +56,17 @@ Property | Default value | Description
 `interval-max`    | `0.2` | Beam max spawn interval 
 <br/>
 
-#### SmokeStack - *[picture](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/wiki/MoreMarks/smokestack.jpg)*
+##### SmokeStack - *[picture](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/wiki/MoreMarks/smokestack.jpg)*
 
 
 <br/>
 
-#### Steam - *[picture](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/wiki/MoreMarks/steam.jpg)*
+##### Steam - *[picture](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/wiki/MoreMarks/steam.jpg)*
 
 
 <br/>
 
-#### SpotLight - *[picture](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/wiki/MoreMarks/spotlight.jpg)*
+##### SpotLight - *[picture](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/wiki/MoreMarks/spotlight.jpg)*
 
 Property | Default value | Description
 -------- | ------------- | -----------
@@ -79,7 +79,7 @@ Property | Default value | Description
 `length` | `32` | SpotLight length
 <br/>
 
-#### Beam - *[picture](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/wiki/MoreMarks/beam.jpg)*
+##### Beam - *[picture](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/wiki/MoreMarks/beam.jpg)*
 
 Property | Default value | Description
 -------- | ------------- | -----------
@@ -93,7 +93,7 @@ Property | Default value | Description
 `amplitude` | `0.0` | Beam amplitude
 <br/>
 
-#### Circle - *[picture](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/wiki/MoreMarks/circle.jpg)*
+##### Circle - *[picture](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/wiki/MoreMarks/circle.jpg)*
 
 Property | Default value | Description
 -------- | ------------- | -----------
@@ -105,7 +105,7 @@ Property | Default value | Description
 `amplitude` | `0.0` | Circle beam amplitude
 <br/>
 
-#### Sprite - *[picture](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/wiki/MoreMarks/sprite.jpg)*
+##### Sprite - *[picture](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/wiki/MoreMarks/sprite.jpg)*
 
 Property | Default value | Description
 -------- | ------------- | -----------
