@@ -63,7 +63,16 @@ Property | Default value | Description
 
 ##### Steam - *[picture](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/wiki/MoreMarks/steam.jpg)*
 
-
+Property | Default value | Description
+-------- | ------------- | -----------
+`position` | `0 0 0` | Steam position (relative to mark position)
+`angles` | `-90 0 0` | Steam angles
+`playerangle` | `0` | Use creator's view angles
+`color` | `255 255 255` | Steam render color
+`alpha` | `150` | Steam render opacity (`0` - `255`)
+`width-start` | `4` | Steam width
+`width-end` | `16` | Steam width
+`length` | `48` | Steam length
 <br/>
 
 ##### SpotLight - *[picture](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/wiki/MoreMarks/spotlight.jpg)*
