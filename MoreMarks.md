@@ -42,7 +42,7 @@ Property | Default value | Description
 `Position` | `0 0 0` | Position (relative to mark position)
 `Angles` | `0 0 0` | Angles (relative to default value or `PlayerAngle`)
 `PlayerAngle` | `0` | Use mark-player angles (checks only existence of this property - not value)
-`Rotation` | `0` | Rotation model speed (`0` = no rotation, `< 0` = rotate in the other direction)
+`Rotation` | `0` | Rotation model speed <br/>&nbsp;&nbsp;&nbsp;&nbsp;`0` = no rotation<br/>&nbsp;&nbsp;&nbsp;&nbsp;`< 0` = rotate in the other direction
 `Model` |  | Model file
 `Skin` | `0` | Model skin
 `Color` | `255 255 255` | Render color
@@ -56,7 +56,7 @@ Property | Default value | Description
 `Position` | `0 0 0` | Position (relative to mark position)
 `Material` | `materials/sprites/physbeam.vmt` | Material file
 `Radius` | `48.0` | Effect radius
-`Color` | `255 255 255` Render color
+`Color` | `255 255 255` | Render color
 `Thickness-min` | `2.0` | Beam min thickness
 `Thickness-max` | `6.0` | Beam max thickness
 `LifeTime-min` | `0.2` | Beam min life time
@@ -91,7 +91,7 @@ Property | Default value | Description
 -------- | ------------- | -----------
 `Position` | `0 0 0` | Position (relative to mark position)
 `Angles` | `-90 0 0` | Angles (relative to default value or `PlayerAngle`)
-`PlayerAngle` | `0` | Use mark-player angles (checks only existence of this property - not value)
+`PlayerAngle` | `0` | Use mark-player angles<br/>&nbsp;&nbsp;&nbsp;&nbsp;- checks only existence of this property, not value
 `Color` | `255 255 255` | Render color
 `Alpha` | `255` | Render alpha/opacity (`0` - `255`)
 `Width-start` | `4` | Effect start width
