@@ -1,4 +1,5 @@
-Wardens can spawn marks by `Shooting + USE` (red mark) or `Shooting + WALK` (blue mark).
+Wardens can spawn marks by `Shooting + USE` (red mark) or `Shooting + WALK` (blue mark).  
+
 ![marks](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/wiki/marks.jpg)
 
 ###Marks settings
