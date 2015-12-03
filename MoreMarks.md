@@ -37,88 +37,116 @@ Mark
 
 ##### Model - *[picture](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/wiki/MoreMarks/model.jpg)*
 
-
-<br/>
-
-##### Tesla - *[picture](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/wiki/MoreMarks/tesla.jpg)*
 Property | Default value | Description
 -------- | ------------- | -----------
-`material`    | `materials/sprites/physbeam.vmt` | Beams material
-`color`    | `255 255 255` | Render color
-`radius`    | `75` | Radius
-`beamcount-min`    | `6` | Beams min count
-`beamcount-max`    | `8` | Beams max count
-`thickness-min`    | `2.0` | Beam min thickness
-`thickness-max`    | `6.0` | Beam max thickness
-`lifetime-min`    | `0.2` | Beam min life time
-`lifetime-max`    | `0.4` | Beam max life time
-`interval-min`    | `0.1` | Beam min spawn interval
-`interval-max`    | `0.2` | Beam max spawn interval 
-<br/>
+`Position` | `0 0 0` | Position (relative to mark position)
+`Angles` | `0 0 0` | Angles (relative to default value or `PlayerAngle`)
+`PlayerAngle` | `0` | Use mark-player angles (checks only existence of this property - not value)
+`Rotation` | `0` | Rotation model speed (`0` = no rotation, `< 0` = rotate in the other direction)
+`Model` |  | Model file
+`Skin` | `0` | Model skin
+`Color` | `255 255 255` | Render color
+`Alpha` | `255` | Render alpha/opacity (`0` - `255`)
 
+<br/>
+##### Tesla - *[picture](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/wiki/MoreMarks/tesla.jpg)*
+
+Property | Default value | Description
+-------- | ------------- | -----------
+`Position` | `0 0 0` | Position (relative to mark position)
+`Material` | `materials/sprites/physbeam.vmt` | Material file
+`Radius` | `48.0` | Effect radius
+`Color` | `255 255 255` Render color
+`Thickness-min` | `2.0` | Beam min thickness
+`Thickness-max` | `6.0` | Beam max thickness
+`LifeTime-min` | `0.2` | Beam min life time
+`LifeTime-max` | `0.4` | Beam max life time
+`Interval-min` | `0.1` | Min beam spawn interval
+`Interval-max` | `0.2` | Max beam spawn interval
+`BeamCount-min` | `6` | Min spawned beam count
+`BeamCount-max` | `8` | Max spawned beam count
+
+<br/>
 ##### SmokeStack - *[picture](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/wiki/MoreMarks/smokestack.jpg)*
 
+Property | Default value | Description
+-------- | ------------- | -----------
+`Position` | `0 0 0` | Position (relative to mark position)
+`Material` | `materials/effects/redflare.vmt` | Material file
+`Size-start` | `8` | Particles start size
+`Size-end` | `8` | Particles end size
+`Color` | `255 255 255` | Render color
+`Alpha` | `255` | Render alpha/opacity (`0` - `255`)
+`Radius` | `48` | Effect radius
+`Length` | `32` | Effect length
+`EmmisionRate` | `24` | Particles emmision rate
+`Speed` | `30` | Particles move speed
+`SpreadSpeed` | `0` | Particles spread speed
+`Twist` | `0` | Particles twist (around `Position`) speed
 
 <br/>
-
 ##### Steam - *[picture](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/wiki/MoreMarks/steam.jpg)*
 
 Property | Default value | Description
 -------- | ------------- | -----------
-`position` | `0 0 0` | Steam position (relative to mark position)
-`angles` | `-90 0 0` | Steam angles
-`playerangle` | `0` | Use creator's view angles
-`color` | `255 255 255` | Steam render color
-`alpha` | `150` | Steam render opacity (`0` - `255`)
-`width-start` | `4` | Steam width
-`width-end` | `16` | Steam width
-`length` | `48` | Steam length
-<br/>
+`Position` | `0 0 0` | Position (relative to mark position)
+`Angles` | `-90 0 0` | Angles (relative to default value or `PlayerAngle`)
+`PlayerAngle` | `0` | Use mark-player angles (checks only existence of this property - not value)
+`Color` | `255 255 255` | Render color
+`Alpha` | `255` | Render alpha/opacity (`0` - `255`)
+`Width-start` | `4` | Effect start width
+`Width-end` | `16` | Effect end width
+`Speed` | `32` | Particles speed
+`Length` | `48` | Effect length (particles stream)
 
+<br/>
 ##### SpotLight - *[picture](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/wiki/MoreMarks/spotlight.jpg)*
 
 Property | Default value | Description
 -------- | ------------- | -----------
-`position` | `0 0 0` | SpotLight position (relative to mark position)
-`angles` | `-90 0 0` | SpotLight angles
-`playerangle` | `0` | Use creator's view angles
-`color` | `255 255 255` | SpotLight render color
-`alpha` | `150` | SpotLight render opacity (`0` - `255`)
-`width` | `8` | SpotLight widht
-`length` | `32` | SpotLight length
-<br/>
+`Position` | `0 0 0` | Position (relative to mark position)
+`Width` | `8` | Light beam width
+`Length` | `32` | Light beam length
+`Color` | `255 255 255` Render color
+`Alpha` | `255` | Render alpha/opacity (`0` - `255`)
+`Angles` | `-90 0 0` | Angles (relative to default value or `PlayerAngle`)
+`PlayerAngle` | `0` | Use mark-player angles (checks only existence of this property - not value)
 
+<br/>
 ##### Beam - *[picture](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/wiki/MoreMarks/beam.jpg)*
 
 Property | Default value | Description
 -------- | ------------- | -----------
-`material` | | Beam material
-`start` | `0 0 0` | Beam start position (relative to mark position)
-`end` | `0 0 48` | Beam end position (relative to mark position)
-`color` | `255 255 255` | Beam render color
-`alpha` | `255` | Beam render opacity (`0` - `255`)
-`width-start` | `1.0` | Beam start width
-`width-end` | `1.0` | Beam end width
-`amplitude` | `0.0` | Beam amplitude
-<br/>
+`Start` | `0 0 0` | Start position (relative to mark position)
+`End` | `0 0 48` | End position (relative to mark position)
+`Material` |  | Material file
+`Width-start` | `1.0` | Beam start width
+`Width-end` | `1.0` | Beam end width
+`Amplitude` | `0.0` | Beam amplitude
+`Color` | `255 255 255` Render color
+`Alpha` | `255` | Render alpha/opacity (`0` - `255`)
 
+<br/>
 ##### Circle - *[picture](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/wiki/MoreMarks/circle.jpg)*
 
 Property | Default value | Description
 -------- | ------------- | -----------
-`material` | | Cicrle beam material
-`position` | `0 0 0` | Circle origin position (relative to mark position)
-`radius` | `32.0` | Circle radius
-`color` | `255 255 255` | Circle render color
-`alpha` | `255` | Circle render opacity (`0` - `255`)
-`amplitude` | `0.0` | Circle beam amplitude
-<br/>
+`Position` | `0 0 0` | Position (relative to mark position)
+`Radius` | `32.0` | Circle radius
+`Material` |  | Material file
+`Width` | `2.0` | Circle beam width
+`Color` | `255 255 255` | Render color
+`Alpha` | `255` | Render alpha/opacity (`0` - `255`)
+`Amplitude` | `0.0` | Circle beam amplitude
 
+<br/>
 ##### Sprite - *[picture](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/wiki/MoreMarks/sprite.jpg)*
 
 Property | Default value | Description
 -------- | ------------- | -----------
-`material` |  | Sprite material
-`position` | `0 0 0` | Sprite position (relative to mark position)
-`color` | `255 255 255` | Sprite render color
-`alpha` | `255` | Sprite render opacity (`0` - `255`)
+`Position` | `0 0 0` | Position (relative to mark position)
+`Material` |  | Material file
+`Size` | `1.0` | Sprite scale (`0.5` = `50%`, `1.0` = `100%`)
+`Brightness` | `255` | Sprite brightness (`255` = full bright)
+
+
