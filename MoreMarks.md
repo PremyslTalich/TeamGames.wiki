@@ -1,6 +1,6 @@
 MoreMarks module allows you to have more than just simple sprite mark (TeamGames default marks), but use eight different types and even combine them to create your own unique marks.
 
-[example](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/wiki/MoreMarks/moremarks.png)
+![example](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/wiki/MoreMarks/moremarks.png)
 
 ### Config format - *[example](https://github.com/KissLick/TeamGames/blob/master/addons/sourcemod/configs/teamgames/moremarks.cfg)*
 ```SourcePawn
