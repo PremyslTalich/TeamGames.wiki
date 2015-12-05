@@ -9,7 +9,7 @@ ConVar | Description
 `tg_mark_limit` | Maximum number of marks spawned at once
 `tg_mark_life` | Time the marks are spawned for
 `tg_mark_laser` | Time the mark's lasers are spawned for (`0.0` = no laser)
-`tg_mark_nobullet` | Mark spawning will not consume ammo and deal damage.
+`tg_mark_nobullet` | Mark spawning will not consume ammo and deal damage.<br/>`0` = off<br/> `1` = on<br/> `2` = on only for red marks
 
 <br/>
 File prefix `[Mark <team> <vertical offset> <scale>]`
