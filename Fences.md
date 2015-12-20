@@ -32,7 +32,7 @@ File prefix `[FenceCorner]`
 ---
 ##### Note #1
 
-asd
+We need to use two different shaders for fence material depending on fence type. For rope it's `SplineRope` and for beam it's for example `Sprite` (beam can accept more shaders). What kind of shader your material uses is in `vmt` file [Source SDK - Creating material](https://developer.valvesoftware.com/wiki/Creating_a_Material#Creating_a_material).
 
 ---
 ##### Note #2
