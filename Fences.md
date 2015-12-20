@@ -30,6 +30,12 @@ File prefix `[FenceCorner]`
 - Example: `[FenceCorner] models/ks/tg/ring_corner.mdl`
 
 ---
+Note #1
+
+asd
+
+---
+Note #2
 
 You can also disable fences on certain maps. This way is better than ConVar `tg_fence_type 0`, because this won't precache needed models.
 
