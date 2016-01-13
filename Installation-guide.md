@@ -10,7 +10,7 @@
  - Those in `extras/`, but you can use your own (I suggest that...)
 7. Upload TeamGames on game server
  - `addons/` and `cfg/` directories
-8. Load TeamGames
+8. Change map to load TeamGames and all modules at once
  - TeamGames will fill `modules.cfg` so you can adjust it
 9. Done! :-)
 
