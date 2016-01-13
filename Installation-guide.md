@@ -25,6 +25,7 @@ IN PROGRESS
  - See [Wiki how to](https://github.com/KissLick/TeamGames/wiki/Chat-&-ColorVariables-config)
 - Create your own [Marks](https://github.com/KissLick/TeamGames/wiki/Marks) using [MoreMarks module](https://github.com/KissLick/TeamGames/wiki/MoreMarks)
 - Create some [permanent fences](https://github.com/KissLick/TeamGames/wiki/Permanent-fences) on your maps to make it easier to use
+- Translate TeamGames to your native language and send me your translations please :innocent: 
 
 ### TeamGames release package scheme
  ```Mask
