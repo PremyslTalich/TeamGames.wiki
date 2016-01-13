@@ -17,8 +17,10 @@ IN PROGRESS
 7. Upload TeamGames on game server
  - `addons/` and `cfg/` directories
 8. Change map to load TeamGames and all modules at once
- - **TeamGames will fill `modules.cfg` so you can adjust it**
-9. Done! :smiley: 
+ - TeamGames will fill `modules.cfg`
+9. Adjust `modules.cfg`
+ - See [Wiki how to](https://github.com/KissLick/TeamGames/wiki/Module-config)
+10. Reload map and done! :smiley: 
 
 ### Some additional/optional steps:
 - Set chat colors in `addons/sourcmod/configs/colorvariables`
