@@ -12,7 +12,7 @@
  - `addons/` and `cfg/` directories
 8. Change map to load TeamGames and all modules at once
  - TeamGames will fill `modules.cfg` so you can adjust it
-9. Done! :-)
+9. Done! :smiley: 
 
 Some additional/optional steps:
 - Set chat colors in `addons/sourcemod/configs/colorvariables`
