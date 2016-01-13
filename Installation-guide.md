@@ -19,6 +19,7 @@
 
 ### Some additional/optional steps:
 - Set chat colors in `addons/sourcmod/configs/colorvariables`
+ - See [Wiki how to](https://github.com/KissLick/TeamGames/wiki/Chat-&-ColorVariables-config)
 
 ### TeamGames release package scheme
  ```Mask
