@@ -1,7 +1,27 @@
+ - not on game server yet
+3. Delete unwanted modules
+ - In `addons/sourcemod/plugins`
+4. Set ConVars in `cfg/sourcemod/teamgames/`
+5. Set your `downloads.cfg`
+ - WIKI_HOW_TO
+6. Upload download files to game server and bziped files to fast download server
+ - Those in `extras/`, but you can use your own (suggest that...)
+7. Upload TeamGames on game server
+ - `addons/` and `cfg/` directories
+8. Load TeamGames
+ - TeamGames will fill `modules.cfg` so you can adjust it
+9. Done! :-)
+
+Some additional/optional steps:
+- Set chat colors in `addons/sourcemod/configs/colorvariables`
+-
+-
+-
+
 TeamGames release package
  ```Mask
 │
-├── addons // Necessary for server
+├── addons // Necessary for game server
 │    │
 │    └── sourcemod
 │         │
@@ -17,7 +37,7 @@ TeamGames release package
 │              │
 │              └── cze // Czech localization
 │
-├── cfg // Necessary for server
+├── cfg // Necessary for game server
 │    │
 │    └── sourcemod
 │         │
