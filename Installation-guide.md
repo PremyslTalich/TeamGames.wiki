@@ -1,4 +1,4 @@
-## How to install TeamGames
+### How to install TeamGames
 
 1. Download [TeamGames release package](https://github.com/KissLick/TeamGames/releases)
  - See package scheme bellow
@@ -17,10 +17,10 @@
  - TeamGames will fill `modules.cfg` so you can adjust it
 9. Done! :smiley: 
 
-## Some additional/optional steps:
+### Some additional/optional steps:
 - Set chat colors in `addons/sourcmod/configs/colorvariables`
 
-TeamGames release package
+### TeamGames release package scheme
  ```Mask
 │
 ├── addons // Necessary for game server
