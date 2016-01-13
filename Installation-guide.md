@@ -5,9 +5,9 @@
  - In `addons/sourcemod/plugins`
 4. Set ConVars in `cfg/sourcemod/teamgames/`
 5. Set your `downloads.cfg`
- - WIKI_HOW_TO
+ - See [Wiki how to](https://github.com/KissLick/TeamGames/wiki/Downloads-config)
 6. Upload download files to game server and bziped files to fast download server
- - Those in `extras/`, but you can use your own (suggest that...)
+ - Those in `extras/`, but you can use your own (I suggest that...)
 7. Upload TeamGames on game server
  - `addons/` and `cfg/` directories
 8. Load TeamGames
