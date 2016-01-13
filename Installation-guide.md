@@ -1,7 +1,7 @@
 ### How to install TeamGames
 
 1. Download [TeamGames release package](https://github.com/KissLick/TeamGames/releases)
- - See package scheme bellow
+ - See [package scheme](#teamgames-release-package-scheme) bellow
 2. Extract package somewhere
  - not on the game server yet
 3. Delete unwanted modules
