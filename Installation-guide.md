@@ -3,7 +3,7 @@
 1. Download [TeamGames release package](https://github.com/KissLick/TeamGames/releases)
  - See package scheme bellow
 2. Extract package somewhere
- - not on game server yet
+ - not on the game server yet
 3. Delete unwanted modules
  - In `addons/sourcemod/plugins`
 4. Set ConVars in `cfg/sourcemod/teamgames/`
