@@ -9,7 +9,7 @@
 4. Set ConVars in `cfg/sourcemod/teamgames/`
 5. Set your `downloads.cfg`
  - See [Wiki how to](https://github.com/KissLick/TeamGames/wiki/Downloads-config)
-6. Upload download files to game server and bziped files to fast download server
+6. Upload download files on game server and bziped files on fast download server
  - Those in `extras/`, but you can use your own (I suggest that...)
 7. Upload TeamGames on game server
  - `addons/` and `cfg/` directories
