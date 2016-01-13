@@ -1,3 +1,6 @@
+IN PROGRESS
+
+
 ### How to install TeamGames
 
 1. Download [TeamGames release package](https://github.com/KissLick/TeamGames/releases)
@@ -20,6 +23,8 @@
 ### Some additional/optional steps:
 - Set chat colors in `addons/sourcmod/configs/colorvariables`
  - See [Wiki how to](https://github.com/KissLick/TeamGames/wiki/Chat-&-ColorVariables-config)
+- Create your own [Marks](https://github.com/KissLick/TeamGames/wiki/Marks) using [MoreMarks module](https://github.com/KissLick/TeamGames/wiki/MoreMarks)
+- Create some [permanent fences](https://github.com/KissLick/TeamGames/wiki/Permanent-fences) on your maps to make it easier to use
 
 ### TeamGames release package scheme
  ```Mask
