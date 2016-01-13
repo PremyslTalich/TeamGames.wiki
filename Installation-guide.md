@@ -1,3 +1,5 @@
+1. Download TeamGames release package -> HERE
+2. Extract package somewhere
  - not on game server yet
 3. Delete unwanted modules
  - In `addons/sourcemod/plugins`
