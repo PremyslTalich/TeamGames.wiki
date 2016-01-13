@@ -1,4 +1,4 @@
-1. Download TeamGames release package -> HERE
+1. Download [TeamGames release package](https://github.com/KissLick/TeamGames/releases)
 2. Extract package somewhere
  - not on game server yet
 3. Delete unwanted modules
