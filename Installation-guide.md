@@ -82,8 +82,5 @@ IN PROGRESS
      ├── drunken rambo overlay bzip
 	 │
      ├── jetorebel // Czech sound for becoming a rebel
-     ├── jetorebel bzip
-	 │
-     ├── rope // Useless now -> delete !!!
-     └── rope bzip
+     └── jetorebel bzip
 ```
