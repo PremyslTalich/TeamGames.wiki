@@ -45,9 +45,7 @@
 │         │
 │         ├── plugins // TeamGames core + modules
 │         │
-│         └── translations // Translations files for TeamGames
-│              │
-│              └── cze // Czech localization
+│         └── translations // Translation files for TeamGames
 │
 ├── cfg // Necessary for game server
 │    │
