@@ -11,7 +11,7 @@ ConVar | Description
 `tg_mark_laser` | Time the mark's lasers are spawned for (`0.0` = no laser)
 `tg_mark_nobullet` | Mark spawning will not consume ammo and deal damage.<br/>`0` = off<br/> `1` = on<br/> `2` = on only for red marks
 `tg_mark_spawndelay` | Mark spawn delay (for each player). (0.0 = no delay)
-`tg_mark_infinitemarks` | If you attempt to spawn mark over limit (tg_mark_limit + 1), oldest mark is removed to allow spawn new mark. (1 = true, 0 = false)
+`tg_mark_infinitemarks` | If you attempt to spawn mark over limit (`tg_mark_limit` + 1), oldest mark is removed to allow spawn new mark. (1 = true, 0 = false)
 
 <br/>
 File prefix `[Mark <team> <vertical offset> <scale>]`
