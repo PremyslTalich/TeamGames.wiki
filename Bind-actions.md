@@ -20,7 +20,7 @@ Action | Description
 `Core_SpawnRedMark` | Spawn Red mark where you aim
 `Core_SpawnBlueMark` | Spawn Blue mark where you aim
  | 
-`Core_MainMenu` | 
+`Core_MainMenu` | TeamGames main menu
  | 
 Menu item ID | Call menu item
 
