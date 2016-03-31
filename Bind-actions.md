@@ -20,8 +20,8 @@ Action | Description
 `Core_SpawnRedMark` | Spawn Red mark where you aim
 `Core_SpawnBlueMark` | Spawn Blue mark where you aim
  | 
-`Core_MainMenu` | TeamGames main menu
+`Core_MainMenu` | Open TeamGames main menu
  | 
-Menu item ID | Call menu item
+Menu item ID | Call menu item (from Module config)
 
 **And of course [Core menu items](Module-config#core-menu-items)** except `Core_GamesRoundLimitInfo` and `Core_Separator`.
