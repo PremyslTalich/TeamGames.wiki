@@ -8,6 +8,7 @@
 - [Marks](Marks)
 - [Fences](Fences)
 - [Commands](Commands)
+- [Bind actions](Bind-actions)
 - [Chat & ColorVariables config](Chat-&-ColorVariables-config)
 - [TG menu & Modules config](Module-config)
 - [Downloads config](Downloads-config)
