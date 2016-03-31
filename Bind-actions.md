@@ -5,3 +5,21 @@ Command | Default key | ConVar to bind action
 `buyammo1` | `,` | `tg_bindaction_buyammo1`
 `buyammo2` | `.` | `tg_bindaction_buyammo2`
 `+lookatweapon` | `f` | `tg_bindaction_lookatweapon`
+
+Action | Description
+------ | -----------
+`Core_SwitchToRedTeam` | Switch player you aim on to Red team
+`Core_SwitchToBlueTeam` | Switch player you aim on to Blue team
+`Core_SwitchToNoneTeam` | Switch player you aim on to None team
+`Core_SwitchAllToNoneTeam` | Switch all players to None team
+`Core_SwitchAllToRedTeam` | Switch all players to Red team
+`Core_SwitchAllToRedTeamJumpToGames` | Switch all players to Red team and open Red only games menu
+`Core_SwitchAllFiftyFifty` | Divide players into Red & Blue team
+`Core_SwitchAllFiftyFiftyJumpToGames` | Divide players into Red & Blue team and open FiftyFifty games menu
+`Core_SpawnRedMark` | Spawn Red mark where you aim
+`Core_SpawnBlueMark` | Spawn Blue mark where you aim
+`` | 
+`` | 
+`` | 
+Menu item ID | Call menu item
+
