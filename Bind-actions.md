@@ -1,4 +1,4 @@
-You can bind a single action to each of three different keys or rather user commands.
+You can bind a single action to each of three different keys or rather user commands. This allows you to on pressing a button call almost every item from TeamGames main menu and some other options.
 
 Command | Default key | ConVar to bind action
 ------- | ----------- | ---------------------
