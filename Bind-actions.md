@@ -24,4 +24,4 @@ Action | Description
  | 
 Menu item ID | Call menu item
 
-**And [Core menu items](Module-config#core-menu-items)**
+**And of course [Core menu items](Module-config#core-menu-items)** except `Core_GamesRoundLimitInfo` and `Core_Separator`.
