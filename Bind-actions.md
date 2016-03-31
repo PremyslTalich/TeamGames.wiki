@@ -1,4 +1,4 @@
-You can bind single action to each of three different keys or rather user commands.
+You can bind a single action to each of three different keys or rather user commands.
 
 Command | Default key | ConVar to bind action
 ------- | ----------- | ---------------------
