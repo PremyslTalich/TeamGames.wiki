@@ -1,11 +1,8 @@
-MoreMarks module allows you to have more than just simple sprite mark (TeamGames default marks), but use eight different types and even combine them to create your own unique marks.
+MoreMarks module allows you to have more than just simple sprite mark (TeamGames default marks), but use eight different types and even combine them to create your own unique marks. You can also create different definition for last spawned mark.
 
 Downloads just put into `configs/teamgames/downloads.cfg` as for every other TeamGames module.
 
 ![example](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/wiki/MoreMarks/example.jpg)
-
-You can also create different definition for last spawned mark.
-
 ![lastmark](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/wiki/MoreMarks/lastmark.png)
 
 ### Config format - *[example](https://github.com/KissLick/TeamGames/blob/master/addons/sourcemod/configs/teamgames/moremarks.cfg)*
