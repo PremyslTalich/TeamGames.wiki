@@ -14,8 +14,9 @@ ConVar | Description
 `tg_mark_infinitemarks` | If you attempt to spawn mark over limit (`tg_mark_limit + 1`), oldest mark is removed to allow spawn new mark.<br/>`1` = true<br/>`0` = false
 
 <br/>
-File prefix `[Mark <team> <vertical offset> <scale>]`
+File prefix `[Mark <team> <vertical offset> <scale> <r> <g> <b> <a>]`
 - Example: `[Mark Red 12.0 0.125] materials/decals/custom/redstar.vmt`
+- Note: Please notice that ability to color and make transparent depends on material shader, this is Source engine limitation.
 
 Argument | Description
 -------- | -----------
