@@ -4,6 +4,10 @@ Downloads just put into `configs/teamgames/downloads.cfg` as for every other Tea
 
 ![example](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/wiki/MoreMarks/example.jpg)
 
+You can also create different definition for last spawned mark.
+
+![example](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/wiki/MoreMarks/lastmark.png)
+
 ### Config format - *[example](https://github.com/KissLick/TeamGames/blob/master/addons/sourcemod/configs/teamgames/moremarks.cfg)*
 ```SourcePawn
 "MoreMarks"
@@ -18,6 +22,16 @@ Downloads just put into `configs/teamgames/downloads.cfg` as for every other Tea
 		"MarkComponent_2"
 		{
 			"ComponentProperty_1" "value"
+		}
+	}
+	
+	"red-last" // Last Red mark definition
+	{
+		"MarkComponent_1"
+		{
+			"ComponentProperty_1" "value"
+			"ComponentProperty_2" "value"
+			"ComponentProperty_3" "value"
 		}
 	}
 	
