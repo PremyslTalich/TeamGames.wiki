@@ -167,6 +167,8 @@ Property | Default value | Description
 `Position` | `0 0 0` | Position (relative to mark position)
 `Material` |  | Material file
 `Size` | `1.0` | Sprite scale (`0.5` = `50%`, `1.0` = `100%`)
-`Brightness` | `255` | Sprite brightness (`255` = full bright)
+`Color` | `255 255 255` | Render color
+`Alpha` | `255` | Render alpha/opacity (`0` - `255`)
+**Notice:** *Pay attention to your material shader, texter rendering may differ.*
 
 
