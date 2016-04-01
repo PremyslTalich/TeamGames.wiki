@@ -6,7 +6,7 @@ Downloads just put into `configs/teamgames/downloads.cfg` as for every other Tea
 
 You can also create different definition for last spawned mark.
 
-![example](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/wiki/MoreMarks/lastmark.png)
+![lastmark](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/wiki/MoreMarks/lastmark.png)
 
 ### Config format - *[example](https://github.com/KissLick/TeamGames/blob/master/addons/sourcemod/configs/teamgames/moremarks.cfg)*
 ```SourcePawn
