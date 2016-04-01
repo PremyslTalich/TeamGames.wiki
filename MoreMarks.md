@@ -44,6 +44,15 @@ You can also create different definition for last spawned mark.
 			"ComponentProperty_3" "value"
 		}
 	}
+	
+	"blue-last" // Last Blue mark definition
+	{
+		"MarkComponent_1"
+		{
+			"ComponentProperty_1" "value"
+			"ComponentProperty_2" "value"
+		}
+	}
 }
 ```
 
