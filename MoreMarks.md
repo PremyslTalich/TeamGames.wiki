@@ -169,4 +169,4 @@ Property | Default value | Description
 `Size` | `1.0` | Sprite scale (`0.5` = `50%`, `1.0` = `100%`)
 `Color` | `255 255 255` | Render color
 `Alpha` | `255` | Render alpha/opacity (`0` - `255`)
-**Note:** *Pay attention to your material shader, texter rendering may differ.*
+**Note:** *Pay attention to your material shader, texture rendering may differ.*
