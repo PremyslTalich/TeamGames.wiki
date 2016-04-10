@@ -14,8 +14,8 @@ Action | Description
 `Core_SwitchAllToNoneTeam` | Switch all players to None team
 `Core_SwitchAllToRedTeam` | Switch all players to Red team
 `Core_SwitchAllToRedTeamJumpToGames` | Switch all players to Red team and open Red only games menu
-`Core_SwitchAllFiftyFifty` | Divide players into Red & Blue team
-`Core_SwitchAllFiftyFiftyJumpToGames` | Divide players into Red & Blue team and open FiftyFifty games menu
+`Core_SwitchAllFiftyFifty` | Divide players into Red & Blue teams
+`Core_SwitchAllFiftyFiftyJumpToGames` | Divide players into Red & Blue teams and open FiftyFifty games menu
  | 
 `Core_SpawnRedMark` | Spawn Red mark where you aim
 `Core_SpawnBlueMark` | Spawn Blue mark where you aim
