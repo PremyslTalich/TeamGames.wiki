@@ -23,7 +23,7 @@ This material should allow you to use all arguments in ```[Mark]``` download pre
 
 ---
 
-If you want your mark to be visible through walls. Use shader parameter ```$ignorez```.
+If you want your mark to be visible through walls. Use shader parameter ```$ignorez```. The best use case for this would be as last mark in [MoreMarks](MoreMarks) module.
 
 **Example:**
 ```SourcePawn
