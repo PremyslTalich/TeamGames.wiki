@@ -23,7 +23,7 @@ This material should allow you to use all arguments in ```[Mark]``` download pre
 
 ---
 
-If you want to have s mark visible through walls. Use shader parameter ```$ignorez```.
+If you want to have mark visible through walls. Use shader parameter ```$ignorez```.
 
 **Example:**
 ```SourcePawn
