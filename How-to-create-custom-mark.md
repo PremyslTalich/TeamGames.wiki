@@ -19,4 +19,17 @@ With this shader you can create material with alpha canal, set opacity of the te
 }
 ```
 
-  This material should allow you to use all arguments in ```[Mark]``` download prefix and also in [MoreMarks](MoreMarks) config.
+This material should allow you to use all arguments in ```[Mark]``` download prefix and also in [MoreMarks](MoreMarks) config.
+
+If you want to have s mark visible through walls. Use shader parameter ```$ignorez```.
+**Example:**
+```SourcePawn
+"UnlitGeneric"
+{
+	"$basetexture" "path/to/your/texture/file"
+	"$translucent" "1" // Allows alpha canal for texture created in image editor
+	"$vertexcolor" "1" // Allows changing render colors in downloads config
+	"$vertexalpha" "1" // Allows changing alpha canal in downloads config
+	"$ignorez"     "1" // Makes mark visible through walls
+}
+```
