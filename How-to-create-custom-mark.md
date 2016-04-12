@@ -19,4 +19,4 @@ With this shader you can create material with alpha canal, set opacity of the te
 }
 ```
 
-  This material should allow you to use all arguments in ```[Mark]``` download prefixe and also in [MoreMarks](MoreMarks) config.
+  This material should allow you to use all arguments in ```[Mark]``` download prefix and also in [MoreMarks](MoreMarks) config.
