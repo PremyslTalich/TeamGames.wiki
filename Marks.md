@@ -17,7 +17,7 @@ ConVar | Description
 
 <br/>
 File prefix `[Mark <team> <vertical offset> <scale> <r> <g> <b> <a>]`
-- Example: `[Mark Red 12.0 0.125 255 255 0 255] materials/decals/custom/redstar.vmt`
+- Example: `[Mark Red 16.0 0.25 255 0 0 255] materials/tg/marks/star.vmt`
 
 Argument | Description
 -------- | -----------
