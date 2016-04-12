@@ -21,6 +21,8 @@ With this shader you can create material with alpha canal, set opacity of the te
 
 This material should allow you to use all arguments in ```[Mark]``` download prefix and also in [MoreMarks](MoreMarks) config.
 
+---
+
 If you want to have s mark visible through walls. Use shader parameter ```$ignorez```.
 
 **Example:**
