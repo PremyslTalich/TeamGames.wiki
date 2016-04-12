@@ -1,4 +1,4 @@
-This is not a tutorial how to make a custom mark, this is more like a set of tips how to make your own custom mark. Creating custom materials is well documented in tutorials listed bellow.
+This is not a tutorial how to make a custom mark, this is more like a few tips how to make your own custom mark. Creating custom materials is well documented in tutorials listed bellow.
 
 - [Source SDK wiki - Material Creation](https://developer.valvesoftware.com/wiki/Material_Creation)
 - [3kliksphilip's video tutorial](https://www.youtube.com/watch?v=6BBq-bQJCHs)
