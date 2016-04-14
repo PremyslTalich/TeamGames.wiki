@@ -12,7 +12,7 @@ ConVar | Description
 `sm_tg_pfence_type` | `0` = beam fence<br/> `1` = rope fence
 
 <br/>
-File prefix `[PermanentFeces-Material <width> <r> <g> <b> <a>]`
+**File prefix** `[PermanentFeces-Material <width> <r> <g> <b> <a>]`
 - Example: `[PermanentFeces-Material 1.0 255 255 255 255] materials/cable/bf_rope.vmt`
 
 Argument | Description
@@ -24,7 +24,7 @@ Argument | Description
 `a` | Rendered amount of alpha (`0-255`)
 
 <br/>
-File prefix `[PermanentFeces-Corner]`
+**File prefix** `[PermanentFeces-Corner]`
 - Example: `[PermanentFeces-Corner] models/ks/tg/ring_corner.mdl`
 
 ---
