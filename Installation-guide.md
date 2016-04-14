@@ -70,10 +70,13 @@
      ├── fence corner // Model for fence corner
      ├── fence corner bzip
      │
+     ├── healthbar // HealthBar materials for game HotPotato
+     ├── healthbar bzip
+     │
      ├── bombtoss flag // BombToss module target/flag model
      ├── bombtoss flag bzip
      │
-     ├── drunken rambo overlay // Overlay for Drunken Rambo game
+     ├── drunken rambo overlay // Overlay for game Drunken Rambo
      ├── drunken rambo overlay bzip
 	 │
      ├── jetorebel // Czech sound for becoming a rebel
