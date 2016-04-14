@@ -20,5 +20,5 @@ ConVar | Description
 `sm_tg_bombtoss_maxbombs` | Maximum number of bombs spawned at once.
 
 <br/>
-File prefix `[BombToss-Target]`
+**File prefix** `[BombToss-Target]`
 - Example: `[BombToss-Target] models/ks/tg/bombtoss_flag.mdl`
