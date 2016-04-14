@@ -14,7 +14,7 @@ ConVar | Description
 `tg_fence_punishcolor` | Color used on punished player
 
 <br/>
-File prefix `[FenceMaterial <width> <r> <g> <b> <a>]`
+**File prefix** `[FenceMaterial <width> <r> <g> <b> <a>]`
 - Example: `[FenceMaterial 1.0 255 255 255 255] materials/cable/bf_rope.vmt`
 
 Argument | Description
@@ -26,7 +26,7 @@ Argument | Description
 `a` | Rendered amount of alpha (`0-255`)
 
 <br/>
-File prefix `[FenceCorner]`
+**File prefix** `[FenceCorner]`
 - Example: `[FenceCorner] models/ks/tg/ring_corner.mdl`
 
 ---
