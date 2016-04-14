@@ -9,7 +9,7 @@
 - [Fences](Fences)
 - [Commands](Commands)
 - [Bind actions](Bind-actions)
-- [TG menu & Modules config](Module-config)
+- [TG menu & Modules config](TG-menu-&-Modules-config)
 - [Chat & ColorVariables config](Chat-&-ColorVariables-config)
 - [Downloads config](Downloads-config)
 - [Logs](Logs)
