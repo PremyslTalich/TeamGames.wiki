@@ -47,6 +47,7 @@ ConVar | Description
 `tg_game_rebelattack` | Action taken when Red/Blue prisoner attacks a warden during a game. <br/> `0` = no dmg & no rebel <br/> `1` = no dmg & make rebel
 `tg_game_killfrags` | How many frags will prisoner get for killing enemy in team game?
 `tg_game_killscore` | How many score points will prisoner get for killing enemy in team game? *(Only for CS:GO)*
+`tg_game_timelock` | Time lock for TG games. (in seconds)
  | 
 `tg_player_selfdmg` | Allow prisoners self damage? <br/> `0` = No self damage <br/> `1` = Allow self damage, but not in game <br/> `2` = Allow self damage, even in game
 
