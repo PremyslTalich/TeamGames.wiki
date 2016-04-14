@@ -27,7 +27,7 @@ File prefix `[HotPotato-healthbar <health> <vertical offset> <scale> <r> <g> <b>
 
 Argument | Description
 -------- | -----------
-`health` | Team (`Red` or `Blue`)
+`health` | Max health level for this healthbar material
 `vertical offset` | Vertical offset of healthbar from player's head
 `scale` | Scale of texture used for healthbar
 `r` | Rendered amount of red color (`0-255`)
