@@ -18,6 +18,8 @@
   - [Permanent fences](Permanent-fences)
   - [MoreMarks](MoreMarks)
   - [BombToss](BombToss)
+- Games
+  - [HotPotato](HotPotato)
 
 ## Developers
 - [How does it work](How-does-it-work)
