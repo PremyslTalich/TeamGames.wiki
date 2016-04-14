@@ -15,11 +15,11 @@ File prefix `[HotPotato-beam <width> <r> <g> <b> <a>]`
 
 Argument | Description
 -------- | -----------
-`width` | Beam width
-`r` | Rendered amount of red color (`0-255`)
-`g` | Rendered amount of green color (`0-255`)
-`b` | Rendered amount of blue color (`0-255`)
-`a` | Rendered amount of alpha (`0-255`)
+`width` | Beam width.
+`r` | Rendered amount of red color (`0-255`).
+`g` | Rendered amount of green color (`0-255`).
+`b` | Rendered amount of blue color (`0-255`).
+`a` | Rendered amount of alpha (`0-255`).
 
 <br/>
 File prefix `[HotPotato-healthbar <health> <vertical offset> <scale> <r> <g> <b> <a>]`
@@ -27,10 +27,10 @@ File prefix `[HotPotato-healthbar <health> <vertical offset> <scale> <r> <g> <b>
 
 Argument | Description
 -------- | -----------
-`health` | Max health level for this healthbar material<br/>Accepts values `10`, `20`, `30`, `40`, `50`, `60`, `70`, `80`, `90` and `100`.
-`vertical offset` | Vertical offset of healthbar from player's head
-`scale` | Scale of texture used for healthbar
-`r` | Rendered amount of red color (`0-255`)
-`g` | Rendered amount of green color (`0-255`)
-`b` | Rendered amount of blue color (`0-255`)
-`a` | Rendered amount of alpha (`0-255`)
+`health` | Max health level for this healthbar material.<br/>Accepts values `10`, `20`, `30`, `40`, `50`, `60`, `70`, `80`, `90` and `100`.
+`vertical offset` | Vertical offset of healthbar from player's head.
+`scale` | Scale of texture used for healthbar.
+`r` | Rendered amount of red color (`0-255`).
+`g` | Rendered amount of green color (`0-255`).
+`b` | Rendered amount of blue color (`0-255`).
+`a` | Rendered amount of alpha (`0-255`).
