@@ -4,9 +4,9 @@ Many Jail mod servers use [Warden plugin](https://forums.alliedmods.net/showthre
 
 ConVar | Description
 ------ | -----------
-`sm_tg_warden_admins` | Treat admins (with access to command `sm_teamgames`) as warden.
-`sm_tg_warden_menu` | Only warden can use TG menu.
-`sm_tg_warden_teams` | Only warden can use TG teams.
-`sm_tg_warden_games` | Only warden can use TG games.
-`sm_tg_warden_marks` | Only warden can use TG marks.
-`sm_tg_warden_fences` | Only warden can use TG fences.
+`tgm_warden_admins` | Treat admins (with access to command `sm_teamgames`) as warden.
+`tgm_warden_menu` | Only warden can use TG menu.
+`tgm_warden_teams` | Only warden can use TG teams.
+`tgm_warden_games` | Only warden can use TG games.
+`tgm_warden_marks` | Only warden can use TG marks.
+`tgm_warden_fences` | Only warden can use TG fences.
