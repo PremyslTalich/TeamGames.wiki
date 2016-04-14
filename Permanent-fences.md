@@ -9,7 +9,7 @@ Menu item ID | Description
 
 ConVar | Description
 ------ | -----------
-`sm_tg_pfence_type` | `0` = beam fence<br/> `1` = rope fence
+`tgm_permanentfences_type` | `0` = beam fence<br/> `1` = rope fence
 
 <br/>
 **File prefix** `[PermanentFeces-Material <width> <r> <g> <b> <a>]`
