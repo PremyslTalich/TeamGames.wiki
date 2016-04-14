@@ -20,6 +20,9 @@
   - [BombToss](BombToss)
 - Games
   - [HotPotato](HotPotato)
+  - [DrunkenRambo](DrunkenRambo)
+  - [HotPotato](HotPotato)
+  - [HotPotato](HotPotato)
 
 ## Developers
 - [How does it work](How-does-it-work)
