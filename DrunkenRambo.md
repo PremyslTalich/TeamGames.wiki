@@ -1,6 +1,6 @@
 ConVar | Description
 ------ | -----------
-`tgm_drunkenrambo_fog_enable` | Enable fog for rambo? (1 = yes, 0 = no).
+`tgm_drunkenrambo_fog_enable` | Enable fog for rambo? (`1` = yes, `0` = no).
 `tgm_drunkenrambo_fog_color` | RGB color code of the fog.
 `tgm_drunkenrambo_fog_distance` | Distance from rambo, where the "fog wall" starts.
 
