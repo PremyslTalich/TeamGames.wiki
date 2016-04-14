@@ -25,8 +25,8 @@ Modular SourceMod plugin system for CS:S/CS:GO JailBreak servers with many featu
 ## Games
 
 **RedOnly:**
-- Hot popato
-- Drunken Rambo
+- [Hot popato](https://github.com/KissLick/TeamGames/wiki/HotPotato)
+- [Drunken Rambo](https://github.com/KissLick/TeamGames/wiki/DrunkenRambo)
 
 **FiftyFifty:**
 - HE grenades
@@ -45,7 +45,7 @@ Modular SourceMod plugin system for CS:S/CS:GO JailBreak servers with many featu
 - WildWest *(CS:GO only)*
 
 ##Non-game modules
-- [Warden](Warden-plugin)
-- [Bomb toss](BombToss)
-- [Permanent fences](Permanent-fences)
-- [MoreMarks](MoreMarks)
+- [Warden](https://github.com/KissLick/TeamGames/wiki/Warden-plugin)
+- [Bomb toss](https://github.com/KissLick/TeamGames/wiki/BombToss)
+- [Permanent fences](https://github.com/KissLick/TeamGames/wiki/Permanent-fences)
+- [MoreMarks](https://github.com/KissLick/TeamGames/wiki/MoreMarks)
