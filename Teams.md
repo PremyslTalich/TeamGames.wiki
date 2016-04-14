@@ -22,7 +22,7 @@ ConVar | Description
 `tg_chat_teamprefix` | Use TG team chat prefix for players in TG team?
 
 <br/>
-File prefix `[PlayerSkin <team>]`
+**File prefix** `[PlayerSkin <team>]`
 - Example: `[PlayerSkin Red] models/player/techknow/prison/team_1/leet_p2.mdl`
 
 Argument | Description
@@ -30,7 +30,7 @@ Argument | Description
 `team` | Team (`Red` or `Blue`)
 
 <br/>
-File prefix `[TeamOverlay <team>]`
+**File prefix** `[TeamOverlay <team>]`
 - Example: `[TeamOverlay Red] materials/overlays/teamgames/redteam.vmt`
 
 Argument | Description
@@ -38,5 +38,5 @@ Argument | Description
 `team` | Team (`Red` or `Blue`)
 
 <br/>
-File prefix `[RebelSound]`
+**File prefix** `[RebelSound]`
 - Example: `[RebelSound] sound/tg/jetorebel.mp3`
