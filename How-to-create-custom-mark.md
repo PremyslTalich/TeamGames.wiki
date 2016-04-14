@@ -5,7 +5,7 @@ This is not a tutorial how to make a custom mark, this is more like a few tips h
 - [tophattwaffle's video tutorial](http://www.tophattwaffle.com/hammer-tutorial-v2-series-13-creating-custom-textures-normals-vmts-packing-a-levels-content/)
 
 
-I will talk only about one shader I deem the best for marks and that is ```UnlitGeneric```.
+I will talk only about one shader I deem the best for marks and that is `UnlitGeneric`.
 With this shader you can create material with alpha canal, set opacity of the texture and change render colors.
 
 **Example:**
@@ -19,11 +19,11 @@ With this shader you can create material with alpha canal, set opacity of the te
 }
 ```
 
-This material should allow you to use all arguments in ```[Mark]``` download prefix and also in [MoreMarks](MoreMarks) config.
+This material should allow you to use all arguments in `[Mark]` download prefix and also in [MoreMarks](MoreMarks) config.
 
 ---
 
-If you want your mark to be visible through walls. Use shader parameter ```$ignorez```. The best use case for this would be as last mark in [MoreMarks](MoreMarks) module.
+If you want your mark to be visible through walls. Use shader parameter `$ignorez`. The best use case for this would be as last mark in [MoreMarks](MoreMarks) module.
 
 **Example:**
 ```SourcePawn
