@@ -1,6 +1,6 @@
 ConVar | Description
 ------ | -----------
-`tgm_hotpotato_healthcheck` | 0 = Nothing<br/>1 = Color players in shades of red according to their health level.<br/>2 = Show healthbar above players.
+`tgm_hotpotato_healthcheck` | `0` = Nothing<br/>`1` = Color players in shades of red according to their health level.<br/>`2` = Show healthbar above players.
 `tgm_hotpotato_damage` | Amount of damage to deal to victim
 `tgm_hotpotato_damageinterval` | Interval between dealing damage to victim
 `tgm_hotpotato_victimspeed` | Set speed of victim (in percent)
