@@ -16,7 +16,7 @@ ConVar | Description
 `tg_mark_infinitemarks` | If you attempt to spawn mark over limit (`tg_mark_limit + 1`), oldest mark is removed to allow spawn new mark.<br/>`1` = true<br/>`0` = false
 
 <br/>
-File prefix `[Mark <team> <vertical offset> <scale> <r> <g> <b> <a>]`
+**File prefix** `[Mark <team> <vertical offset> <scale> <r> <g> <b> <a>]`
 - Example: `[Mark Red 16.0 0.25 255 0 0 255] materials/tg/marks/star.vmt`
 
 Argument | Description
@@ -30,7 +30,7 @@ Argument | Description
 `a` | Rendered amount of alpha (`0-255`)
 
 <br/>
-File prefix `[MarkLaser <team> <r> <g> <b> <a>]`
+**File prefix** `[MarkLaser <team> <r> <g> <b> <a>]`
 - Example: `[MarkLaser Red 255 0 0 255] materials/sprites/laserbeam.vmt`
 
 Argument | Description
