@@ -13,6 +13,24 @@ File prefix `[HotPotato]`
 File prefix `[HotPotato-beam <width> <r> <g> <b> <a>]`
 - Example: `[HotPotato-beam 1.0 255 255 255 255] materials/sprites/laserbeam.vmt`
 
+Argument | Description
+-------- | -----------
+`width` | Beam width
+`r` | Rendered amount of red color (`0-255`)
+`g` | Rendered amount of green color (`0-255`)
+`b` | Rendered amount of blue color (`0-255`)
+`a` | Rendered amount of alpha (`0-255`)
+
 <br/>
 File prefix `[HotPotato-healthbar <health> <vertical offset> <scale> <r> <g> <b> <a>]`
 - Example: `[HotPotato-healthbar 50 16.0 0.25 255 255 255 255] materials/tg/healthbar/50.vmt`
+
+Argument | Description
+-------- | -----------
+`health` | Team (`Red` or `Blue`)
+`vertical offset` | Vertical offset of healthbar from player's head
+`scale` | Scale of texture used for healthbar
+`r` | Rendered amount of red color (`0-255`)
+`g` | Rendered amount of green color (`0-255`)
+`b` | Rendered amount of blue color (`0-255`)
+`a` | Rendered amount of alpha (`0-255`)
