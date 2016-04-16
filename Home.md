@@ -24,16 +24,16 @@ Modular SourceMod plugin system for CS:S/CS:GO JailBreak servers with many featu
 
 ## Games
 
-**RedOnly:**
-- [Hot popato](https://github.com/KissLick/TeamGames/wiki/HotPotato)
-- [Drunken Rambo](https://github.com/KissLick/TeamGames/wiki/DrunkenRambo)
-
-**FiftyFifty:**
+**Team games only:**
 - HE grenades
 - Machines + 500 HP
 - Cocktail party *(CS:GO only)*
 
-**Both:**
+**Red team games only:**
+- [Hot popato](https://github.com/KissLick/TeamGames/wiki/HotPotato)
+- [Drunken Rambo](https://github.com/KissLick/TeamGames/wiki/DrunkenRambo)
+
+**Both game types:**
 - Chicken hunt *(CS:GO only)*
 - Gun fight
 - HeadShot only
