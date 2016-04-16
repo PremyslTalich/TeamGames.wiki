@@ -2,7 +2,7 @@
 
 Modular SourceMod plugin system for CS:S/CS:GO JailBreak servers with many features:
 - Two [teams](https://github.com/KissLick/TeamGames/wiki/Teams), red and blue
-- Team based [games](https://github.com/KissLick/TeamGames/wiki/Games)
+- Two types of [games](https://github.com/KissLick/TeamGames/wiki/Games) - Red vs. Blue or Red team only
 - Two different [marks](https://github.com/KissLick/TeamGames/wiki/Marks) (each for one team and extensible with [MoreMarks module](https://github.com/KissLick/TeamGames/wiki/MoreMarks))
 - [Fences](https://github.com/KissLick/TeamGames/wiki/Fences) (reacts only to prisoners and according to server settings)
 - Fully in translations files and using [ColorVariables](https://github.com/KissLick/ColorVariables)
