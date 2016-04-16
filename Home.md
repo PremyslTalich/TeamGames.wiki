@@ -24,7 +24,7 @@ Modular SourceMod plugin system for CS:S/CS:GO JailBreak servers with many featu
 
 ## Games
 
-**Team games only:**
+**Team games (Red vs. Blue) only:**
 - HE grenades
 - Machines + 500 HP
 - Cocktail party *(CS:GO only)*
