@@ -28,7 +28,7 @@ TeamGames log file session started (file "logs/teamgames/1440691951-jb_clouds_fi
 [RoundStart]
 	[SetPlayerTeam] "Raška<2><STEAM_1:0:65423154><>" moved "Brandon<8><BOT><>" to "RedTeam"
 	[SetPlayerTeam] "Raška<2><STEAM_1:0:65423154><>" was moved to "BlueTeam"
-	[GamePrepare] (ID: "GunFight-FiftyFifty")
+	[GamePrepare] (ID: "GunFight-TeamGame")
 	{
 		Settings: "MP7"
 		Activator: "KissLick<1><STEAM_1:0:25154845><>"
@@ -36,10 +36,10 @@ TeamGames log file session started (file "logs/teamgames/1440691951-jb_clouds_fi
 		RedTeam (1): "Brandon<8><BOT><>"
 		BlueTeam (1): "Raška<2><STEAM_1:0:65423154><>"
 	}
-	[GameStart] (ID: "GunFight-FiftyFifty")
-		[GunFight-FiftyFifty][PlayerDeath] "Raška<2><STEAM_1:0:65423154><>" (BlueTeam) killed "Brandon<8><BOT><>" (RedTeam)
-		[GunFight-FiftyFifty][OnTeamEmpty] "Brandon<8><BOT><>" (RedTeam) (reason = "Death")
-	[GameEnd] (ID: "GunFight-FiftyFifty")
+	[GameStart] (ID: "GunFight-TeamGame")
+		[GunFight-TeamGame][PlayerDeath] "Raška<2><STEAM_1:0:65423154><>" (BlueTeam) killed "Brandon<8><BOT><>" (RedTeam)
+		[GunFight-TeamGame][OnTeamEmpty] "Brandon<8><BOT><>" (RedTeam) (reason = "Death")
+	[GameEnd] (ID: "GunFight-TeamGame")
 	{
 		Winner team: "BlueTeam"
 	
