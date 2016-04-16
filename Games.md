@@ -1,5 +1,5 @@
 TeamGames has two types of games
-- **FiftyFifty** - Red prisoners against Blue prisoners (equal numbers by default, could be changed via `tg_game_checkteams`).
+- **TeamGame** - Red prisoners vs. Blue prisoners (ConVar `tg_game_checkteams` can check if teams are equal).
 - **RedOnly** - Only Red prisoners are allowed.
 
 But most games are made in both types.
