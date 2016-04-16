@@ -18,7 +18,7 @@ You can do following things with the config:
 		{
 			"visibility" "0" // Make this item invisible
 		}
-		"Core_GamesMenu-FiftyFifty"{}
+		"Core_GamesMenu-TeamGame"{}
 		"Core_GamesMenu-RedOnly"{}
 		"Core_FencesMenu"{}
 		"Core_StopGame"{}
@@ -39,7 +39,7 @@ You can do following things with the config:
 	}
 	"GamesMenu" // DO NOT CHANGE THIS!
 	{
-		"KnifeFight-FiftyFifty"
+		"KnifeFight-TeamGame"
 		{
 			"name"	"KnifeFight"
 		}
@@ -47,7 +47,7 @@ You can do following things with the config:
 		{
 			"name"	"KnifeFight"
 		}
-		"ReloadBattle-FiftyFifty"
+		"ReloadBattle-TeamGame"
 		{
 			"name"	"Reload battle"
 		}
@@ -64,7 +64,7 @@ Item | Description
 ---- | -----------
 `Core_TeamsMenu` | Open TG teams menu
 `Core_GamesMenu` | Open TG games menu
-`Core_GamesMenu-FiftyFifty` | Open TG games menu (with only FiftyFifty games)
+`Core_GamesMenu-TeamGame` | Open TG games menu (with only TeamGame games)
 `Core_GamesMenu-RedOnly` | Open TG games menu (with only RedOnly games)
 `Core_FencesMenu` | Open TG fences menu
 `Core_StopGame` | Stop currently running game
