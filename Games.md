@@ -6,16 +6,6 @@ But most games are made in both types.
 
 ### Official games list
 
-**RedOnly:**
-- Hot popato
-- Drunken Rambo
-
-**FiftyFifty:**
-- HE grenades
-- Machines + 500 HP
-- Cocktail party *(CS:GO only)*
-
-**Both:**
 - Chicken hunt *(CS:GO only)*
 - Gun fight
 - HeadShot only
@@ -24,6 +14,16 @@ But most games are made in both types.
 - Pistol zoom battle
 - Reload battle
 - Taser mania *(CS:GO only)*
+- WildWest *(CS:GO only)*
+
+**Team games (Red vs. Blue) only:**
+- HE grenades
+- Machines + 500 HP
+- Cocktail party *(CS:GO only)*
+
+**Red team games only:**
+- [Hot popato](https://github.com/KissLick/TeamGames/wiki/HotPotato)
+- [Drunken Rambo](https://github.com/KissLick/TeamGames/wiki/DrunkenRambo)
 
 ### Commands
 
