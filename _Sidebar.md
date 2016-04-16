@@ -5,6 +5,8 @@
 - [Installation guide](Installation-guide)
 - [Teams](Teams)
 - [Games](Games)
+  - [HotPotato](HotPotato)
+  - [DrunkenRambo](DrunkenRambo)
 - [Marks](Marks)
 - [Fences](Fences)
 - [Commands](Commands)
@@ -18,9 +20,6 @@
   - [Permanent fences](Permanent-fences)
   - [MoreMarks](MoreMarks)
   - [BombToss](BombToss)
-- Games
-  - [HotPotato](HotPotato)
-  - [DrunkenRambo](DrunkenRambo)
 
 ## Developers
 - [How does it work](How-does-it-work)
