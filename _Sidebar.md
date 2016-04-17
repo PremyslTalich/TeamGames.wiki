@@ -25,10 +25,10 @@
 - [How does it work](How-does-it-work)
 - [Api site](http://www.teamgames.ga/teamgames)
 - Commented examples
-  - [Simple FiftyFifty game](Simple-KnifeFight)
+  - [Simple Team game](Simple-KnifeFight) (*Red* vs. *Blue*)
   - [Simple menu item](Simple-bomb-spawner)
 - Module templates
-  - [FiftyFifty game](https://github.com/KissLick/TeamGames/blob/master/addons/sourcemod/scripting/modules/examples%20and%20templates/Template_FiftyFiftyGame.sp)
+  - [Team game](https://github.com/KissLick/TeamGames/blob/master/addons/sourcemod/scripting/modules/examples%20and%20templates/Template_TeamGame.sp)
   - [Both types game](https://github.com/KissLick/TeamGames/blob/master/addons/sourcemod/scripting/modules/examples%20and%20templates/Template_BothTypesGame.sp)
   - [Menu item](https://github.com/KissLick/TeamGames/blob/master/addons/sourcemod/scripting/modules/examples%20and%20templates/Template_MenuItem.sp)
   - [Translations template](https://github.com/KissLick/TeamGames/blob/master/addons/sourcemod/scripting/modules/examples%20and%20templates/Template.phrases.txt)
