@@ -25,7 +25,7 @@
 - [How does it work](How-does-it-work)
 - [Api site](http://www.teamgames.ga/teamgames)
 - Commented examples
-  - [Simple Team game](Simple-KnifeFight) (*Red* vs. *Blue*)
+  - [Simple Team game](Simple-KnifeFight)
   - [Simple menu item](Simple-bomb-spawner)
 - Module templates
   - [Team game](https://github.com/KissLick/TeamGames/blob/master/addons/sourcemod/scripting/modules/examples%20and%20templates/Template_TeamGame.sp)
