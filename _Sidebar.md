@@ -23,7 +23,7 @@
 
 ## Developers
 - [How does it work](How-does-it-work)
-- [Api site](http://www.teamgames.ga/teamgames)
+- [Api site]()
 - Commented examples
   - [Simple Team game](Simple-KnifeFight)
   - [Simple menu item](Simple-bomb-spawner)
