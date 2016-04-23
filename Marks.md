@@ -2,6 +2,8 @@ Wardens can spawn marks by `Shooting + USE` (red mark), `Shooting + WALK` (blue 
 
 ***Not sure how to create custom mark?*** *See [How to create custom mark](How-to-create-custom-mark) ;-)*
 
+***Want to create more complex marks?*** *Use [MoreMarks](https://github.com/KissLick/TeamGames/wiki/MoreMarks) module!*
+
 ![marks](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/wiki/marks.jpg)
 
 ###Marks settings
