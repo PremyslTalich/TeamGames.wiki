@@ -1,4 +1,4 @@
-	Say we want to add "Spawn bomb" item into TG menu. First of all, you will need to know how to create a plugin for [SourceMod](http://www.sourcemod.net/) (at least basic one).
+Say we want to add "Spawn bomb" item into TG menu. First of all, you will need to know how to create a plugin for [SourceMod](http://www.sourcemod.net/) (at least basic one).
 
 ---
 Now we can move to the actual menu item module. So let's start from scratch.
