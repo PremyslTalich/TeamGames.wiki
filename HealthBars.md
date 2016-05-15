@@ -4,3 +4,21 @@ So, we have three different natives for HealthBars.
 - [`TG_AttachPlayerHealthBar`](http://kisslick.github.io/TeamGames/?TG_AttachPlayerHealthBar)
 - [`TG_UpdatePlayerHealthBar`](http://kisslick.github.io/TeamGames/?TG_UpdatePlayerHealthBar)
 - [`TG_DestoryPlayerHealthBar`](http://kisslick.github.io/TeamGames/?TG_DestoryPlayerHealthBar)
+
+## Example
+```SourcePawn
+public TG_OnGameStart(const String:id[], TG_GameType:gameType, client, const String:gameSettings[], Handle:dataPack)
+{
+	if (!StrEqual(id, GAME_ID))
+		return;
+
+	for (new i = 1; i <= MaxClients; i++) {
+		if (!TG_IsPlayerRedOrBlue(i))
+			continue;
+
+		// Add HealthBar and adjust it to 500HP
+		SetEntityHealth(i, 500);
+		TG_AttachPlayerHealthBar(i, 500);
+	}
+}
+```
