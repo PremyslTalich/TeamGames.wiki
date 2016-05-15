@@ -1,4 +1,4 @@
-Say we want to add "Spawn bomb" item into TG menu. First of all, you will need to know how to create a plugin for [SourceMod](http://www.sourcemod.net/) (at least basic one).
+	Say we want to add "Spawn bomb" item into TG menu. First of all, you will need to know how to create a plugin for [SourceMod](http://www.sourcemod.net/) (at least basic one).
 
 ---
 Now we can move to the actual menu item module. So let's start from scratch.
@@ -175,7 +175,7 @@ public TG_AskModuleName(TG_ModuleType:type, const String:id[], client, String:na
 }
 
 // Somebody selected menu item/menu item in TG menu
-public TG_OnMenuSelected(TG_ModuleType:type, const String:id[], client)
+public TG_OnMenuSelected(TG_ModuleType:type, const String:id[], TG_GameType:gameType, client)
 {
 	// Check if it's your menu item
 	if (type == TG_MenuItem && StrEqual(id, ITEM_ID)) {
