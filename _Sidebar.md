@@ -32,6 +32,7 @@
   - [Menu item](https://github.com/KissLick/TeamGames/blob/master/addons/sourcemod/scripting/modules/examples%20and%20templates/Template_MenuItem.sp)
   - [Translations template](https://github.com/KissLick/TeamGames/blob/master/addons/sourcemod/scripting/modules/examples%20and%20templates/Template.phrases.txt)
 - How To's
+  - [HealthBars](HealthBars)
   - [Game settings](Game-settings)
   - [Plugin chat](Plugin-chat)
   - [Files in modules](Files-in-modules)
