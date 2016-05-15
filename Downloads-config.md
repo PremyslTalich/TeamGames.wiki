@@ -16,7 +16,7 @@ Prefix | Description
 `[FenceMaterial <width> <r> <g> <b> <a>]` | Material file used for fence beam/rope
 `[FenceCorner]` | Model file used for fence corners
  | 
-`[HealthBar <HP = 10, 20, ..., 100> <vertical offset> <scale> <r> <g> <b> <a>]` | Material used as HealthBar for given <HP> level
+`[HealthBar <HP = 10, 20, ..., 100> <vertical offset> <scale> <r> <g> <b> <a>]` | Material used as HealthBar for given `<HP>`
 
 **Every prefixed file is given to TG modules via**
 ```SourcePawn
