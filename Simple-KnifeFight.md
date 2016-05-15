@@ -1,4 +1,4 @@
-Say, we want to create a simple knife fight game (*Red team* vs. *Blue team*). First of all, you will need to know how to create a plugin for [SourceMod](http://www.sourcemod.net/) (at least basic one).
+Say, we want to create a simple knife fight game (*Red team* vs. *Blue team* and *Red team* vs. *Red team*). First of all, you will need to know how to create a plugin for [SourceMod](http://www.sourcemod.net/) (at least basic one).
 
 ---
 
