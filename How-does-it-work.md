@@ -11,7 +11,7 @@ TeamGames is very open modular system, there is almost no privacy.
   - **TeamGame** - Red prisoners against Blue prisoners.
   - **RedOnly** - Only Red prisoners are allowed.
 - **You must remeber, that you allways have to check for your game ID before assuming, that your game is running.**
-- One plugin can contain more than one game (many contains both game types of it's game).
+- One plugin can contain more than one game.
 - Game process diagram:
 
 ![game process](https://raw.githubusercontent.com/KissLick/TeamGames/master/extras/wiki/game_process.png)
