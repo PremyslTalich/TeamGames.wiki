@@ -16,8 +16,9 @@ public TG_OnGameStart(const String:id[], TG_GameType:gameType, client, const Str
 		if (!TG_IsPlayerRedOrBlue(i))
 			continue;
 
-		// Add HealthBar and adjust it to 500HP
 		SetEntityHealth(i, 500);
+
+		// Add HealthBar and adjust it to 500HP
 		TG_AttachPlayerHealthBar(i, 500);
 	}
 }
