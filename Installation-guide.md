@@ -16,7 +16,7 @@
 8. Change map to load TeamGames and all modules at once
  - TeamGames will fill `modules.cfg`
 9. Adjust your `modules.cfg`
- - See [Wiki how to](https://github.com/KissLick/TeamGames/wiki/Module-config)
+ - See [Wiki how to](https://github.com/KissLick/TeamGames/wiki/TG-menu-&-Modules-config)
 10. Reload map and done! :smiley: 
 
 <br/>
