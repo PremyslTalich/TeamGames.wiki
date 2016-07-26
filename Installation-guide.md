@@ -82,3 +82,7 @@
      ├── jetorebel // Czech sound for becoming a rebel
      └── jetorebel bzip
 ```
+
+### Compiling TeamGames
+
+.
