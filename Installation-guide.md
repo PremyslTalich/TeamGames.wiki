@@ -30,6 +30,12 @@
 
 <br/>
 
+### Compiling TeamGames
+
+Soon...
+
+<br/>
+
 ### TeamGames release package scheme
  ```Mask
 │
@@ -82,7 +88,3 @@
      ├── jetorebel // Czech sound for becoming a rebel
      └── jetorebel bzip
 ```
-
-### Compiling TeamGames
-
-Soon...
