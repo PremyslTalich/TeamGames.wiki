@@ -33,6 +33,14 @@
 ### Compiling TeamGames
 
 Soon...
+- [smlib](https://github.com/bcserv/smlib)
+- [emitsoundany]()
+- [scp]()
+- [updater]()
+- [lastrequest]()
+- []()
+- []()
+- []()
 
 <br/>
 
