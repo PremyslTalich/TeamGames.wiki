@@ -42,10 +42,11 @@
   - [menu-stocks](https://github.com/KissLick/Menu-stocks)
   - [colorvariables](https://github.com/KissLick/ColorVariables)
   - [dtc](https://github.com/KissLick/DownloadTableConfig)
-1. Compile source file `sourcemod/scripting/TeamGames.sp`
+1. Compile source file `sourcemod/scripting/TeamGames.sp` (only this one, the other `.sp` files are included into this one)
   - This will compile TeamGames core
 1. Modules (in `sourcemod/scripting/modules`) need to be compiled one by one
 
+Right now TeamGames compiles only in old SourceMod compiler. I use `1.6.0-dev+c744b39` (Yeah I know... shame on me :innocent:) - and I didn't try newer one. However I am gonna fix the issue with newer SourceMod compiler soon.
 <br/>
 
 ### TeamGames release package scheme
