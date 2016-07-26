@@ -32,15 +32,19 @@
 
 ### Compiling TeamGames
 
-Soon...
-- [smlib](https://github.com/bcserv/smlib)
-- [emitsoundany]()
-- [scp]()
-- [updater]()
-- [lastrequest]()
-- []()
-- []()
-- []()
+1. Download TeamGames source codes and copy them into your `sourcemod/scripting/` directory
+1. Download all the includes and copy them into your `sourcemod/scripting/include/` directory
+  - [smlib](https://github.com/bcserv/smlib)
+  - [emitsoundany](https://forums.alliedmods.net/showthread.php?t=237045)
+  - [scp](https://forums.alliedmods.net/showthread.php?t=198501)
+  - [updater](https://forums.alliedmods.net/showthread.php?t=169095)
+  - [lastrequest](https://github.com/dataviruset/sm-hosties)
+  - [menu-stocks](https://github.com/KissLick/Menu-stocks)
+  - [colorvariables](https://github.com/KissLick/ColorVariables)
+  - [dtc](https://github.com/KissLick/DownloadTableConfig)
+1. Compile source file `sourcemod/scripting/TeamGames.sp`
+  - This will compile TeamGames core
+1. Modules (in `sourcemod/scripting/modules`) need to be compiled one by one
 
 <br/>
 
