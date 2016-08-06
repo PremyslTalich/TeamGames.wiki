@@ -2,22 +2,23 @@
 
 1. Download [TeamGames release package](https://github.com/KissLick/TeamGames/releases)
  - See [package scheme](#teamgames-release-package-scheme) bellow
-2. Extract package somewhere
+1. Extract package somewhere
  - not on the game server yet
-3. Delete unwanted modules
+1. Delete unwanted modules
  - In `addons/sourcemod/plugins`
-4. Set ConVars in `cfg/sourcemod/teamgames/`
-5. Set your `downloads.cfg`
+1. Set ConVars in `cfg/sourcemod/teamgames/`
+1. Set your `downloads.cfg`
  - See [Wiki how to](https://github.com/KissLick/TeamGames/wiki/Downloads-config)
-6. Upload download files on game server and bziped files on fast download server
+ - You can just uncomment & change files
+1. Upload download files on game server and bziped files on fast download server
  - Those in `extras/`, but you can use your own (I suggest that...)
-7. Upload TeamGames on game server
- - `addons/` and `cfg/` directories
-8. Change map to load TeamGames and all modules at once
- - TeamGames will fill `modules.cfg`
-9. Adjust your `modules.cfg`
+1. Adjust your `modules.cfg`
  - See [Wiki how to](https://github.com/KissLick/TeamGames/wiki/TG-menu-&-Modules-config)
-10. Reload map and done! :smiley: 
+ - By default it contains all the modules, so just **remove the unwanted ones**
+1. Upload TeamGames on game server
+ - `addons/` and `cfg/` directories
+1. Change map to load TeamGames and all modules at once
+1. Done! :smiley: 
 
 <br/>
 
@@ -46,7 +47,6 @@
   - This will compile TeamGames core
 1. Modules (in `sourcemod/scripting/modules`) need to be compiled one by one
 
-Right now TeamGames compiles only in old SourceMod compiler. I use `1.6.0-dev+c744b39` (Yeah I know... shame on me :innocent:) - and I didn't try newer one. However I am gonna fix the issue with newer SourceMod compiler soon.
 <br/>
 
 ### TeamGames release package scheme
