@@ -74,7 +74,7 @@
 │
 └── extras // Some extra files like models, materials and sounds (of course you can use your own)
 	 │
-     ├── prisoner team // Prisoner skins - broken -> upload fixed !!!
+     ├── prisoner team // Prisoner skins
      ├── prisoner team bzip
      │
      ├── countdown // Countdown before game starts
